@@ -52,23 +52,7 @@ function viewHome() {
   if (!introTorn) tearIntro();
 }
 
-function tearIntro() {
-  introTorn = true;
-  const pts = []; for (let x = 0; x < 100; x += 1.5 + Math.random() * 2.5) pts.push([x, 64 + (x - 50) * .12 + (Math.random() - .5) * 5]); pts.push([100, 70 + (Math.random() - .5) * 4]);
-  const poly = (arr, dy, top) => { const e = arr.map(([x, y]) => `${x.toFixed(1)}% ${(y + dy).toFixed(1)}%`); return `polygon(${top ? ['0% 0%', '100% 0%', ...e.reverse()] : [...e, '100% 100%', '0% 100%']})`; };
-  const c = h(`<div class="tear-cover" role="button" aria-label="Tear open to start">
-    <div class="half top"><div class="fringe" style="clip-path:${poly(pts, 1.3, true)}"></div><div class="face" style="clip-path:${poly(pts, 0, true)}"></div></div>
-    <div class="half bottom"><div class="fringe" style="clip-path:${poly(pts, -1.3, false)}"></div><div class="face" style="clip-path:${poly(pts, 0, false)}"></div></div>
-    <div class="tear-msg"><h1>${t('tear_h')}</h1><p>${t('tear_p')}</p></div>
-    <div class="curl"></div></div>`);
-  document.body.appendChild(c);
-  let sx = null;
-  const open = () => { if (c.classList.contains('open')) return; Sound.whoosh(); c.classList.add('open'); setTimeout(() => c.remove(), 1400); };
-  c.addEventListener('pointerdown', e => sx = e.clientX);
-  c.addEventListener('pointermove', e => { if (sx !== null && Math.abs(e.clientX - sx) > 60) open(); });
-  c.addEventListener('pointerup', open);
-  addEventListener('keydown', function k(e) { if (e.key === 'Enter' || e.key === ' ') { open(); removeEventListener('keydown', k); } });
-}
+/* tearIntro() lives in js/fx.js */
 
 /* ---------- MAP ---------- */
 function viewMap() {
@@ -125,28 +109,16 @@ function viewLevel(id) {
             <div class="reallife">${gt(g, 'real')}</div>
             <button class="btn primary big go">${t('lets_play')}</button></div>
           <div class="mascot">${bulbo('wow', 130)}</div></div>
-        <div class="curtain"><div class="drape"></div><div class="msg"><h2>${g.icon} ${gt(g, 'title')}</h2><p>${t('curtain_p')}</p></div></div>
-        <div class="puller" role="button" aria-label="Open curtain">🤚<small>${t('pull')}</small></div>
       </div>
       <p style="text-align:center"><button class="btn small ghost skip">${t('skip')}</button></p>
     </div></section>`;
-  const root = $('.level', app), th = $('.theatre', root), cur = $('.curtain', root), pul = $('.puller', root);
+  const root = $('.level', app), th = $('.theatre', root);
   stagger([$('.level-head', root), th], 110);
-  const SHUT = .07;
-  const setP = p => { cur.style.transform = `scaleX(${1 - p * (1 - SHUT)})`; $('.msg', cur).style.opacity = 1 - p * 2; pul.style.transform = `translate(${-p * th.clientWidth * .6}px,-50%)`; };
-  let opened = false;
-  const open = () => {
-    if (opened) return; opened = true;
-    th.classList.add('open'); setP(1); Sound.whoosh();
-    stagger($$('.concept > *', root), 80, 350);
-    setTimeout(() => $('.mascot .bulbo', root)?.classList.add('bounce'), 800);
+  mountCloth(th, `<h2>${g.icon} ${gt(g, 'topic') || gt(g, 'title')}</h2><p class="cm-game">🎮 ${gt(g, 'title')}</p><p>${t('curtain_p')}</p>`, () => {
+    stagger($$('.concept > *', root), 90, 650);
+    setTimeout(() => $('.mascot .bulbo', root)?.classList.add('bounce'), 1300);
     Voice.say(State.lang === 'te' ? '' : `${g.learn.big}. ${g.learn.real}`);
-  };
-  let sx = null;
-  pul.addEventListener('pointerdown', e => { sx = e.clientX; pul.setPointerCapture(e.pointerId); pul.style.animation = 'none'; cur.style.transition = 'none'; });
-  pul.addEventListener('pointermove', e => { if (sx === null) return; setP(Math.max(0, Math.min(1, (sx - e.clientX) / (th.clientWidth * .6)))); });
-  pul.addEventListener('pointerup', e => { const moved = sx - e.clientX; sx = null; cur.style.transition = ''; if (moved > th.clientWidth * .15 || Math.abs(moved) < 6) open(); else setP(0); });
-  cur.addEventListener('click', open);
+  });
   const play = () => { Sound.click(); Voice.stop(); playLevel(g, root); };
   $('.go', root).onclick = play; $('.skip', root).onclick = play;
 }
@@ -199,7 +171,13 @@ function render() {
 function route() {
   Voice.stop();
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (document.startViewTransition && !reduce) document.startViewTransition(render);
+  if (document.startViewTransition && !reduce && document.visibilityState === 'visible') {
+    let done = false;
+    const vt = document.startViewTransition(() => { done = true; render(); });
+    vt.ready.catch(() => { }); vt.finished.catch(() => { });
+    vt.updateCallbackDone.catch(() => { if (!done) { done = true; render(); } }); // aborted transition: still show the page
+    setTimeout(() => { if (done) return; try { vt.skipTransition(); } catch (e) { } setTimeout(() => { if (!done) { done = true; render(); } }, 60); }, 450);
+  }
   else { app.classList.remove('page-in'); render(); void app.offsetWidth; app.classList.add('page-in'); }
 }
 addEventListener('hashchange', route);
