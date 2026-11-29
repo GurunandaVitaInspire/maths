@@ -39,9 +39,12 @@ function viewHome() {
       <span class="floaty" style="right:9%;bottom:10%;animation-delay:-4.5s">aₙ = a + (n−1)d</span>
     </div>
   </section>
+  <div id="rackMount"></div>
   <section class="steps">
     ${[1, 2, 3].map(i => `<div class="step paper torn"><span class="tape"></span><div class="num">${i}.</div><h3>${t('step' + i + '_h')}</h3><p>${t('step' + i + '_p')}</p></div>`).join('')}
   </section>`;
+  mountRail($('#rackMount', app), Games);
+  scrollReveal([$('.rack', app)]);
   $$('.step', app).forEach(s => tornClip(s, { amp: 10 }));
   stagger([...$$('.hero-text > *', app), $('.hero-art', app)], 90);
   scrollReveal($$('.step', app));

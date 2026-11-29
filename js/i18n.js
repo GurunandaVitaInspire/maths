@@ -33,7 +33,10 @@ const STR = {
     music_on: 'Music on 🎵', music_off: 'Music off', sfx_on: 'Sound effects on 🔊', sfx_off: 'Sound effects off',
     voice_on: 'Voice explanations on 🗣️', voice_off: 'Voice explanations off', voice_en_only: 'Voice speaks English for now. Telugu voice is coming soon!',
     lang_changed: 'Language: English', in_game: 'Language will switch on the next screen.', en_note: '',
-    t_music: 'Background music', t_sfx: 'Sound effects', t_voice: 'Voice explanations'
+    t_music: 'Background music', t_sfx: 'Sound effects', t_voice: 'Voice explanations',
+    rail_eyebrow: 'Chapter rack · 15 games', rail_h: 'Flip through the chapters, right on the page.',
+    rail_caption: 'Brush along the rail to face a chapter. Click it to lift it and see the formula.',
+    rail_open: 'Open', rail_new: 'NEW', rail_close: 'Close', rail_art: 'Art', rail_formula: 'Formula'
   },
   te: {
     nav_journey: 'ప్రయాణం', nav_formulas: 'సూత్రాల గోడ', nav_notebook: 'తప్పుల పుస్తకం',
@@ -64,7 +67,10 @@ const STR = {
     music_on: 'సంగీతం ఆన్ 🎵', music_off: 'సంగీతం ఆఫ్', sfx_on: 'సౌండ్ ఎఫెక్ట్స్ ఆన్ 🔊', sfx_off: 'సౌండ్ ఎఫెక్ట్స్ ఆఫ్',
     voice_on: 'వాయిస్ వివరణలు ఆన్ 🗣️', voice_off: 'వాయిస్ వివరణలు ఆఫ్', voice_en_only: 'ప్రస్తుతం వాయిస్ ఇంగ్లీష్‌లో మాట్లాడుతుంది. తెలుగు వాయిస్ త్వరలో వస్తుంది!',
     lang_changed: 'భాష: తెలుగు', in_game: 'తదుపరి స్క్రీన్‌లో భాష మారుతుంది.', en_note: 'ℹ️ గణిత వివరణలు ప్రస్తుతం ఇంగ్లీష్‌లో ఉన్నాయి.',
-    t_music: 'నేపథ్య సంగీతం', t_sfx: 'సౌండ్ ఎఫెక్ట్స్', t_voice: 'వాయిస్ వివరణలు'
+    t_music: 'నేపథ్య సంగీతం', t_sfx: 'సౌండ్ ఎఫెక్ట్స్', t_voice: 'వాయిస్ వివరణలు',
+    rail_eyebrow: 'అధ్యాయాల ర్యాక్ · 15 ఆటలు', rail_h: 'అధ్యాయాలను ఇక్కడే తిరగేసి చూడండి.',
+    rail_caption: 'అధ్యాయాన్ని ముందుకు తిప్పడానికి రైలుపై మౌస్ కదపండి. సూత్రం చూడటానికి దాన్ని క్లిక్ చేయండి.',
+    rail_open: 'తెరువు', rail_new: 'కొత్తది', rail_close: 'మూసివేయి', rail_art: 'బొమ్మ', rail_formula: 'సూత్రం'
   }
 };
 
