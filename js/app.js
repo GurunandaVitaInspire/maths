@@ -98,7 +98,7 @@ function viewMap() {
         ${i === nextIdx ? `<span class="youare">${t('next_stop')}</span>` : ''}
         <svg class="pinmark" viewBox="0 0 46 60"><path d="M23 2C11 2 3 10.5 3 21.5 3 36 23 58 23 58s20-22 20-36.5C43 10.5 35 2 23 2z" fill="${st ? '#16A06A' : '#FF5A5F'}" stroke="#1E1B3A" stroke-width="3"/><circle cx="23" cy="21" r="12" fill="#fff" stroke="#1E1B3A" stroke-width="2.5"/></svg>
         <span class="pin-ico">${g.icon}</span>
-        <span class="st-card paper ${side}" style="--r:${(i % 3 - 1) * 1.5}deg"><span class="chap">${i + 1}. ${gt(g, 'chapter')}</span><h4>${gt(g, 'title')}</h4>
+        <span class="st-card paper ${side}" style="--r:${(i % 3 - 1) * 1.5}deg"><span class="chap">${chapterLabel(g)}</span><h4>${gt(g, 'topic')}</h4><span class="gname">🎮 ${gt(g, 'title')}</span>
           <span class="stars">${[0, 1, 2].map(k => `<span class="${k < st ? '' : 'off'}">⭐</span>`).join('')}</span></span></a>`;
     }).join('')}
   </div>`;
@@ -193,7 +193,7 @@ function render() {
   $('#sheetWrap').classList.remove('show'); $('#sheetWrap').innerHTML = '';
   window.inGame = false;
   $$('.nav a').forEach(a => a.classList.toggle('on', a.dataset.nav === page || (page === 'play' && a.dataset.nav === 'map')));
-  ({ map: viewMap, play: () => viewLevel(arg), formulas: viewFormulas, notebook: () => viewNotebook(false) }[page] || viewHome)();
+  ({ map: viewMap, play: () => viewLevel(arg), formulas: viewFormulas, notebook: () => viewNotebook(false), syllabus: viewSyllabus }[page] || viewHome)();
   scrollTo(0, 0);
 }
 function route() {

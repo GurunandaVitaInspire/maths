@@ -78,3 +78,4 @@
   .deck{width:58px; height:244px} .rack-track{gap:22px; padding:58px 34px 54px}
 }
 @media (prefers-reduced-motion: reduce){ .deck.front .d-glint{animation:none} }
+.st-card .gname{display:block; font-size:12px; font-weight:700; color:var(--muted); margin:-2px 0 2px}

@@ -34,9 +34,15 @@ const STR = {
     voice_on: 'Voice explanations on 🗣️', voice_off: 'Voice explanations off', voice_en_only: 'Voice speaks English for now. Telugu voice is coming soon!',
     lang_changed: 'Language: English', in_game: 'Language will switch on the next screen.', en_note: '',
     t_music: 'Background music', t_sfx: 'Sound effects', t_voice: 'Voice explanations',
-    rail_eyebrow: 'Chapter rack · 15 games', rail_h: 'Flip through the chapters, right on the page.',
+    rail_eyebrow: 'Chapter rack · {n} games', rail_h: 'Flip through the chapters, right on the page.',
     rail_caption: 'Brush along the rail to face a chapter. Click it to lift it and see the formula.',
-    rail_open: 'Open', rail_new: 'NEW', rail_close: 'Close', rail_art: 'Art', rail_formula: 'Formula'
+    rail_open: 'Open', rail_new: 'NEW', rail_close: 'Close', rail_art: 'Art', rail_formula: 'Formula', rail_review: 'Review', rail_game: 'Game',
+    nav_syllabus: 'Syllabus', s_chip: 'CBSE / NCERT · Class 10 · 2025-26', s_h1: 'Class 10 Maths Syllabus 📚',
+    s_p: 'All 14 NCERT chapters in 7 units (80 marks theory + 20 internal assessment). Every chapter has its own game.',
+    s_cov: 'How much of the syllabus the games cover', s_full: 'Played in the game', s_part: 'Taught in the explanations', s_none: 'Coming soon',
+    s_unit: 'Unit', s_marks: 'marks', s_ch: 'Chapter', s_class: 'Class',
+    s_review_h: 'Foundation review (Classes 6–8)', s_review_p: 'Not in the Class 10 exam, but Class 10 builds on them. Warm up here first.',
+    s_note: 'This list follows the rationalised NCERT textbook used by CBSE for 2025-26 (the Constructions chapter was removed). State boards such as AP and Telangana may name or order chapters differently.'
   },
   te: {
     nav_journey: 'ప్రయాణం', nav_formulas: 'సూత్రాల గోడ', nav_notebook: 'తప్పుల పుస్తకం',
@@ -68,9 +74,15 @@ const STR = {
     voice_on: 'వాయిస్ వివరణలు ఆన్ 🗣️', voice_off: 'వాయిస్ వివరణలు ఆఫ్', voice_en_only: 'ప్రస్తుతం వాయిస్ ఇంగ్లీష్‌లో మాట్లాడుతుంది. తెలుగు వాయిస్ త్వరలో వస్తుంది!',
     lang_changed: 'భాష: తెలుగు', in_game: 'తదుపరి స్క్రీన్‌లో భాష మారుతుంది.', en_note: 'ℹ️ గణిత వివరణలు ప్రస్తుతం ఇంగ్లీష్‌లో ఉన్నాయి.',
     t_music: 'నేపథ్య సంగీతం', t_sfx: 'సౌండ్ ఎఫెక్ట్స్', t_voice: 'వాయిస్ వివరణలు',
-    rail_eyebrow: 'అధ్యాయాల ర్యాక్ · 15 ఆటలు', rail_h: 'అధ్యాయాలను ఇక్కడే తిరగేసి చూడండి.',
+    rail_eyebrow: 'అధ్యాయాల ర్యాక్ · {n} ఆటలు', rail_h: 'అధ్యాయాలను ఇక్కడే తిరగేసి చూడండి.',
     rail_caption: 'అధ్యాయాన్ని ముందుకు తిప్పడానికి రైలుపై మౌస్ కదపండి. సూత్రం చూడటానికి దాన్ని క్లిక్ చేయండి.',
-    rail_open: 'తెరువు', rail_new: 'కొత్తది', rail_close: 'మూసివేయి', rail_art: 'బొమ్మ', rail_formula: 'సూత్రం'
+    rail_open: 'తెరువు', rail_new: 'కొత్తది', rail_close: 'మూసివేయి', rail_art: 'బొమ్మ', rail_formula: 'సూత్రం', rail_review: 'పునశ్చరణ', rail_game: 'ఆట',
+    nav_syllabus: 'సిలబస్', s_chip: 'CBSE / NCERT · 10వ తరగతి · 2025-26', s_h1: '10వ తరగతి గణితం సిలబస్ 📚',
+    s_p: 'మొత్తం 14 NCERT అధ్యాయాలు, 7 యూనిట్లలో (80 మార్కుల సిద్ధాంతం + 20 అంతర్గత మూల్యాంకనం). ప్రతి అధ్యాయానికి సొంత ఆట ఉంది.',
+    s_cov: 'ఆటలు సిలబస్‌ను ఎంత వరకు కవర్ చేస్తున్నాయి', s_full: 'ఆటలో ఆడతారు', s_part: 'వివరణల్లో నేర్పిస్తారు', s_none: 'త్వరలో',
+    s_unit: 'యూనిట్', s_marks: 'మార్కులు', s_ch: 'అధ్యాయం', s_class: 'తరగతి',
+    s_review_h: 'పునాది పునశ్చరణ (6–8 తరగతులు)', s_review_p: '10వ తరగతి పరీక్షలో ఉండవు, కానీ 10వ తరగతి వీటిపైనే ఆధారపడుతుంది. ముందు ఇక్కడ సాధన చేయండి.',
+    s_note: 'ఈ జాబితా 2025-26కి CBSE ఉపయోగించే హేతుబద్ధీకరించిన NCERT పాఠ్యపుస్తకాన్ని అనుసరిస్తుంది (నిర్మాణాలు అధ్యాయం తొలగించబడింది). AP, తెలంగాణ వంటి రాష్ట్ర బోర్డులు అధ్యాయాల పేర్లు లేదా క్రమాన్ని వేరుగా ఇవ్వవచ్చు.'
   }
 };
 
@@ -136,6 +148,12 @@ const TE_GAMES = {
   seesaw: { title: 'సగటు సీసా', chapter: 'సాంఖ్యక శాస్త్రం', big: 'సగటు అంటే సమతుల్య బిందువు',
     html: '<p>ప్రతి దత్తాంశ విలువను సీసాపై ఒక దిమ్మెగా ఉంచండి. సీసా సమతుల్యం కావడానికి ఆధారాన్ని ఉంచాల్సిన చోటే <b>సగటు</b>.</p><p>అందుకే <b>Σ(x − x̄) = 0</b>: సగటు కంటే తక్కువ దూరాలు ఎక్కువ దూరాలను రద్దు చేస్తాయి. అతి పెద్ద విలువలు సగటును బాగా లాగుతాయి!</p>',
     real: '🏏 బ్యాటర్ సగటు: మొత్తం పరుగులు ÷ ఇన్నింగ్స్ సంఖ్య.', coach: 'సీసా సమతుల్యం అయ్యే వరకు పసుపు ఆధారం ▲ ను లాగండి. అదే సగటు!' },
+  ratios: { title: 'నిష్పత్తుల ల్యాబ్', chapter: 'త్రికోణమితి పరిచయం', big: 'ప్రతి లంబకోణ త్రిభుజంలో మూడు రహస్య నిష్పత్తులు',
+    html: '<p>కోణం θ కి: <b>ఎదుటి భుజం</b> θ కి ఎదురుగా ఉంటుంది, <b>ఆసన్న భుజం</b> θ ని తాకుతుంది, <b>కర్ణం</b> లంబకోణానికి ఎదురుగా ఉంటుంది (అతి పొడవైనది).</p><p><b>sin θ</b> = ఎదుటి/కర్ణం, <b>cos θ</b> = ఆసన్న/కర్ణం, <b>tan θ</b> = ఎదుటి/ఆసన్న. వీటి వ్యుత్క్రమాలు cosec, sec, cot. ఎల్లప్పుడూ: <b>sin²θ + cos²θ = 1</b>.</p>',
+    real: '♿ ర్యాంపులు, పైకప్పుల వాలు, మెట్లు అన్నీ tan θ తో రూపొందిస్తారు.', coach: 'ముందు భుజాలను గుర్తించండి, తర్వాత నిష్పత్తిని ఎంచుకోండి!' },
+  tangent: { title: 'స్పర్శరేఖ టచ్', chapter: 'వృత్తాలు', big: 'స్పర్శరేఖ వృత్తాన్ని ఒకే ఒక బిందువు వద్ద తాకుతుంది',
+    html: '<p>ఒక రేఖ వృత్తాన్ని తాకకపోవచ్చు, రెండు బిందువుల వద్ద ఖండించవచ్చు (<b>ఛేదనరేఖ</b>), లేదా <b>ఒకే ఒక</b> బిందువు వద్ద తాకవచ్చు: అదే <b>స్పర్శరేఖ</b>.</p><p>స్పర్శ బిందువు వద్ద <b>వ్యాసార్ధం స్పర్శరేఖకు లంబం</b> (90°). బాహ్య బిందువు నుండి గీసిన రెండు స్పర్శరేఖల పొడవులు <b>సమానం</b>: PA = PB.</p>',
+    real: '🚲 రోడ్డుపై చక్రం ఒకే బిందువు వద్ద తాకుతుంది: రోడ్డు చక్రానికి స్పర్శరేఖ!', coach: 'స్లయిడర్‌తో రేఖను తిప్పి వృత్తాన్ని ఒకే బిందువు వద్ద తాకేలా చేయండి!' },
   prob: { title: 'సంభావ్యత ప్రయోగశాల', chapter: 'సంభావ్యత', big: 'అవకాశం = అనుకూల ÷ మొత్తం',
     html: '<p>సంభావ్యత ఏదైనా జరిగే అవకాశాన్ని <b>0</b> (అసాధ్యం) నుండి <b>1</b> (ఖచ్చితం) వరకు కొలుస్తుంది. సమాన అవకాశం గల ఫలితాలకు: కావలసిన వాటిని లెక్కించి, మొత్తంతో భాగించండి.</p><p>ప్రయోగాన్ని చాలాసార్లు చేస్తే <b>ప్రయోగాత్మక</b> సంభావ్యత <b>సైద్ధాంతిక</b> సంభావ్యతకు దగ్గరవుతుంది. <b>P(E కాదు) = 1 − P(E)</b>.</p>',
     real: '🌧️ “70% వర్షం అవకాశం” అంటే P(వర్షం) = 0.7, కాబట్టి గొడుగు తీసుకెళ్ళండి!', coach: 'సంభావ్యతను ఊహించండి, తర్వాత వందల సార్లు ప్రయోగం చేద్దాం!' }

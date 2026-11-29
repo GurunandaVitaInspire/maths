@@ -25,7 +25,7 @@ function deckArt(g, i, id) {
     case 3: pat = `<rect width="238" height="1000" fill="${lt}"/>` + Array.from({ length: 22 * 7 }, (_, k) => { const r = Math.floor(k / 7), q = k % 7, x = 17 + q * 34 + (r % 2) * 17, y = 20 + r * 46, d = Math.hypot(x - 119, y - 640); const rad = Math.max(0, 15 * (1 - d / 520)); return rad > .5 ? `<circle cx="${x}" cy="${y}" r="${rad.toFixed(1)}" fill="${dk}"/>` : ''; }).join(''); break;
     default: pat = `<rect width="238" height="1000" fill="${dk}"/>` + Array.from({ length: 13 }, (_, k) => `<circle cx="119" cy="720" r="${40 + k * 48}" stroke="${k % 2 ? c : lt}" stroke-width="18" fill="none" opacity="${(1 - k / 16).toFixed(2)}"/>`).join('');
   }
-  const title = gt(g, 'title');
+  const title = gt(g, 'topic') || gt(g, 'title'), num = g.ch ? String(g.ch).padStart(2, '0') : 'R' + (i + 1);
   return `<svg class="deck-svg" viewBox="0 0 238 1000" preserveAspectRatio="none" aria-hidden="true">
     <defs><clipPath id="${id}c"><path d="${DECK_D}"/></clipPath>
       <linearGradient id="${id}s" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".46"/><stop offset=".45" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity=".04"/></linearGradient>
@@ -35,8 +35,9 @@ function deckArt(g, i, id) {
       ${pat}
       <circle cx="119" cy="270" r="74" fill="#FFFDF8" stroke="#1E1B3A" stroke-width="8"/>
       <text x="119" y="300" text-anchor="middle" font-size="84">${g.icon}</text>
-      <g transform="translate(119 585) rotate(-90)"><text text-anchor="middle" y="17" font-family="Fredoka, 'Noto Sans Telugu', sans-serif" font-weight="700" font-size="50" fill="#FFFDF8" stroke="#1E1B3A" stroke-width="10" paint-order="stroke" ${title.length > 15 ? 'textLength="440" lengthAdjust="spacingAndGlyphs"' : ''}>${title}</text></g>
-      <text x="119" y="905" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="96" fill="#FFFDF8" stroke="#1E1B3A" stroke-width="10" paint-order="stroke">${String(i + 1).padStart(2, '0')}</text>
+      <g transform="translate(119 585) rotate(-90)"><text text-anchor="middle" y="17" font-family="Fredoka, 'Noto Sans Telugu', sans-serif" font-weight="700" font-size="${title.length > 18 ? 50 : 60}" fill="#FFFDF8" stroke="#1E1B3A" stroke-width="10" paint-order="stroke" ${title.length > 12 ? 'textLength="480" lengthAdjust="spacingAndGlyphs"' : ''}>${title}</text></g>
+      <text x="119" y="818" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="30" letter-spacing="4" fill="#FFFDF8" stroke="#1E1B3A" stroke-width="6" paint-order="stroke">${g.ch ? 'CH' : 'REVIEW'}</text>
+      <text x="119" y="905" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="96" fill="#FFFDF8" stroke="#1E1B3A" stroke-width="10" paint-order="stroke">${num}</text>
       <rect width="238" height="1000" fill="url(#${id}v)"/>
       <rect class="d-shade" width="238" height="1000" fill="url(#${id}s)"/>
       <rect class="d-glint" x="-170" width="170" height="1000" fill="url(#${id}g)"/>
@@ -63,7 +64,7 @@ function gripArt(g, i, id) {
         <text text-anchor="middle" y="14" font-family="Fredoka, sans-serif" font-weight="700" font-size="40" fill="#1E1B3A" ${f.length > 18 ? 'textLength="430" lengthAdjust="spacingAndGlyphs"' : ''}>${f}</text>
       </g>
       <text x="119" y="140" text-anchor="middle" font-size="62">${g.icon}</text>
-      <text x="119" y="925" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="58" fill="#FFD873">#${String(i + 1).padStart(2, '0')}</text>
+      <text x="119" y="925" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="58" fill="#FFD873">${g.ch ? 'Ch ' + g.ch : 'Review'}</text>
     </g>
     <circle cx="119" cy="34" r="6" fill="#0d0c16"/>
   </svg>`;
@@ -76,10 +77,10 @@ function mountRail(root, games) {
   const n = games.length;
   root.innerHTML = `<section class="rack" aria-label="${t('rail_h')}">
     <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="hookMetal" x1="0" x2="1"><stop offset="0" stop-color="#5d5b70"/><stop offset=".45" stop-color="#fff"/><stop offset=".75" stop-color="#4B4867"/><stop offset="1" stop-color="#a9a7bb"/></linearGradient></defs></svg>
-    <header class="rack-head"><p class="eyebrow">${t('rail_eyebrow')}</p><h2>${t('rail_h')}</h2></header>
+    <header class="rack-head"><p class="eyebrow">${t('rail_eyebrow', { n: games.length })}</p><h2>${t('rail_h')}</h2></header>
     <div class="rack-scroll"><div class="rack-track" role="group" aria-roledescription="deck rail">
       <div class="rack-bar" aria-hidden="true"><i class="br l"></i><i class="br r"></i></div>
-      ${games.map((g, i) => { const st = State.best[g.id] || 0; return `<button class="deck" data-i="${i}" tabindex="${i ? -1 : 0}" aria-label="${gt(g, 'title')}" style="--rest:${restAngle(i)}deg">
+      ${games.map((g, i) => { const st = State.best[g.id] || 0; return `<button class="deck" data-i="${i}" tabindex="${i ? -1 : 0}" aria-label="${gt(g, 'topic')}: ${gt(g, 'title')}" style="--rest:${restAngle(i)}deg">
         <span class="d-swing">${HOOK}
           <span class="d-turn">${deckArt(g, i, 'rk' + i)}</span>
           <span class="d-tag"><i></i><b>${st ? '★'.repeat(st) + '☆'.repeat(3 - st) : t('rail_new')}</b></span>
@@ -115,7 +116,7 @@ function mountRail(root, games) {
     if (i !== null) {
       impulse(i - 1, -26); impulse(i + 1, 26); Sound.tone(520 + i * 18, .06, 'triangle', 0, .05);
       const g = games[i], st = State.best[g.id] || 0;
-      cap.textContent = gt(g, 'title'); sub.textContent = `${gt(g, 'chapter')} · ${st ? '⭐'.repeat(st) : t('rail_new')}`;
+      cap.textContent = `${g.ch ? g.ch + '. ' : ''}${gt(g, 'chapter')}`; sub.textContent = `${chapterLabel(g)} · 🎮 ${t('rail_game')}: ${gt(g, 'title')} · ${st ? '⭐'.repeat(st) : t('rail_new')}`;
       act.href = `#/play/${g.id}`; act.innerHTML = `▶ ${t('f_play')}: ${g.icon} ${gt(g, 'title')}`;
       if (playing) { const d = decks[i]; scroller.scrollTo({ left: d.offsetLeft - scroller.clientWidth / 2 + d.offsetWidth / 2, behavior: 'smooth' }); }
     } else { cap.textContent = t('rail_caption'); sub.textContent = ''; act.href = '#/map'; act.innerHTML = `🗺️ ${t('btn_start')}`; }
@@ -164,8 +165,8 @@ function openDeck(games, i, deckEl, decks) {
     <div class="dd-grid">
       <div class="dd-fig"><span class="dd-shadow"></span><div class="dd-spin"><div class="dd-face art">${deckArt(g, i, 'dd' + i)}</div><div class="dd-face grip">${gripArt(g, i, 'dg' + i)}</div></div></div>
       <div class="dd-info">
-        <p class="dd-count">${String(i + 1).padStart(2, '0')} / ${String(n).padStart(2, '0')} · ${gt(g, 'chapter')}</p>
-        <h3>${g.icon} ${gt(g, 'title')}</h3>
+        <p class="dd-count">${chapterLabel(g)} · 🎮 ${t('rail_game')}: ${gt(g, 'title')}</p>
+        <h3>${g.icon} ${gt(g, 'chapter')}</h3>
         <p class="dd-stars">${st ? '⭐'.repeat(st) + ' <span>' + st + '/3</span>' : `<span class="chip sunny">${t('rail_new')}</span>`}</p>
         <p class="dd-big">💡 ${gt(g, 'big')}</p>
         <div class="formula">${g.learn.formula}</div>
