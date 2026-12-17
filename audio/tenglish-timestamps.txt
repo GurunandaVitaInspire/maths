@@ -1,0 +1,251 @@
+clip | start | end | transcript (times in the full recording, Telugu part only)
+voice_on | 00:06.11 | 00:13.05 | Voice explanations ఇప్పుడు on అయ్యాయి. మీరు చేసే ప్రతి తప్పునీ నేను అర్థమయ్యేలా వివరిస్తాను.
+good_1 | 00:16.25 | 00:19.08 | అద్భుతం! చాలా brilliant గా చేశారు!
+good_2 | 00:22.10 | 00:25.31 | అదరగొట్టేశారు! సరిగ్గా సమాధానం చెప్పారు!
+good_3 | 00:28.61 | 00:31.75 | భలే ఆలోచించారు! మీ thinking చాలా బాగుంది!
+good_4 | 00:34.63 | 00:38.15 | సరిగ్గా చెప్పారు! గురి తప్పలేదు, perfect!
+good_5 | 00:41.22 | 00:44.68 | శభాష్! మీరు చాలా excellent గా ఆడుతున్నారు!
+why | 00:46.72 | 00:50.15 | ఈ సమాధానం ఎందుకు తప్పైందో ఇప్పుడు చూద్దాం.
+result_0 | 00:55.92 | 01:02.36 | ఆగకండి, ప్రయత్నిస్తూనే ఉండండి. ప్రతి expert కూడా ఒకప్పుడు beginner గానే మొదలుపెట్టారు.
+result_1 | 01:05.59 | 01:08.78 | మంచి start ఇచ్చారు! ఇలాగే ముందుకు వెళ్ళండి.
+result_2 | 01:12.10 | 01:17.05 | చాలా బాగా ఆడారు! ఇంకొంచెం practice చేస్తే మూడు stars మీవే.
+result_3 | 01:22.18 | 01:26.81 | ఒక్క మాటలో చెప్పాలంటే perfect! మీరు అద్భుతంగా ఆడారు.
+score_0 | 01:31.59 | 01:35.94 | ఈసారి మీకు మొత్తం fifty కి zero మార్కులు వచ్చాయి.
+score_5 | 01:40.64 | 01:44.31 | ఈసారి మీకు మొత్తం fifty కి five మార్కులు వచ్చాయి.
+score_10 | 01:48.83 | 01:53.07 | ఈసారి మీకు మొత్తం fifty కి ten మార్కులు వచ్చాయి.
+score_15 | 01:58.39 | 02:02.40 | ఈసారి మీకు మొత్తం fifty కి fifteen మార్కులు వచ్చాయి.
+score_20 | 02:07.41 | 02:11.30 | ఈసారి మీకు మొత్తం fifty కి twenty మార్కులు వచ్చాయి.
+score_25 | 02:17.10 | 02:21.41 | ఈసారి మీకు మొత్తం fifty కి twenty five మార్కులు వచ్చాయి.
+score_30 | 02:26.49 | 02:30.41 | ఈసారి మీకు మొత్తం fifty కి thirty మార్కులు వచ్చాయి.
+score_35 | 02:36.18 | 02:40.48 | ఈసారి మీకు మొత్తం fifty కి thirty five మార్కులు వచ్చాయి.
+score_40 | 02:45.36 | 02:49.16 | ఈసారి మీకు మొత్తం fifty కి forty మార్కులు వచ్చాయి.
+score_45 | 02:55.46 | 02:59.73 | ఈసారి మీకు మొత్తం fifty కి forty five మార్కులు వచ్చాయి.
+score_50 | 03:05.31 | 03:09.50 | ఈసారి మీకు మొత్తం fifty కి fifty మార్కులు వచ్చాయి.
+frog.title | 03:12.48 | 03:14.61 | ఈ ఆట పేరు Integer Frog.
+frog.big | 03:17.86 | 03:22.50 | Integers ని కలపడం అంటే, number line మీద కప్పలా దూకడమే.
+frog.real | 03:31.62 | 03:43.68 | ఒక ఉదాహరణ చూద్దాం. Temperature minus four degrees ఉంది, అది ఇంకో six degrees పెరిగింది. అంటే కుడి వైపుకి ఆరు సార్లు దూకాలి, అప్పుడు two degrees కి చేరుకుంటాం.
+frog.wrong | 03:48.79 | 03:54.08 | మీరు ఎంచుకున్న చోట కప్ప దిగలేదు. అది ఎక్కడ దిగిందో తెర మీద చూడండి.
+frog.add_pos | 04:00.37 | 04:07.43 | మొదటి సంఖ్య దగ్గర మొదలుపెట్టండి. Positive సంఖ్యని కలుపుతున్నాం కాబట్టి, కప్ప కుడి వైపుకి దూకుతుంది.
+frog.add_neg | 04:14.23 | 04:21.53 | మొదటి సంఖ్య దగ్గర మొదలుపెట్టండి. Negative సంఖ్యని కలుపుతున్నాం కాబట్టి, కప్ప ఎడమ వైపుకి దూకుతుంది.
+frog.sub_pos | 04:27.69 | 04:35.33 | మొదటి సంఖ్య దగ్గర మొదలుపెట్టండి. Positive సంఖ్యని తీసివేస్తున్నాం కాబట్టి, కప్ప ఎడమ వైపుకి దూకుతుంది.
+frog.sub_neg | 04:42.79 | 04:51.96 | Negative సంఖ్యని తీసివేస్తే దిశ మారిపోతుంది. రెండు minus గుర్తులు కలిసి plus అవుతాయి, అందుకే కప్ప కుడి వైపుకి దూకుతుంది.
+frog.tip | 04:59.71 | 05:06.41 | ఒక చిన్న tip. మీరు తీసివేయాల్సిన చోట కలిపారు. Minus గుర్తు ఉంటే వ్యతిరేక దిశలో దూకాలి.
+pizza.title | 05:09.92 | 05:12.49 | ఈ ఆట పేరు Pizza Fractions.
+pizza.big | 05:16.61 | 05:20.73 | Pizza ఒక్కటే, కానీ దాన్ని కోసే విధానాలు మాత్రం వేరు.
+pizza.real | 05:28.60 | 05:35.45 | ఎనిమిది ముక్కలు ఉన్న pizza లో మీరు రెండు తిన్నారనుకోండి. అంటే మొత్తం pizza లో one fourth తిన్నట్టే.
+pizza.serve_wrong | 05:41.73 | 05:46.17 | మీరు topping వేసిన ముక్కలు, అడిగిన fraction కి సరిపోలేదు.
+pizza.serve_explain | 05:58.07 | 06:10.63 | ఇక్కడ ప్రతి పెద్ద భాగాన్ని ఇంకా చిన్న ముక్కలుగా కోశారు. అందుకే fraction లో పైన, కింద ఉన్న సంఖ్యలని ఒకే సంఖ్యతో గుణించాలి. అప్పుడు ఎన్ని ముక్కలు కావాలో తెలుస్తుంది.
+pizza.serve_slip | 06:19.06 | 06:29.00 | ఇది చాలామంది చేసే తప్పే. మీరు పైన ఉన్న సంఖ్య చూసి అన్నే ముక్కలు ఎంచుకున్నారు. కానీ ఇక్కడ ముక్కలు ఇంకా చిన్నవి, కాబట్టి ఎక్కువ కావాలి.
+pizza.not_simple | 06:39.66 | 06:48.70 | మీ సమాధానం విలువ సరైనదే, కానీ దాన్ని ఇంకా simplify చేయలేదు. పైనా కిందా ఉన్న సంఖ్యలని వాటి HCF తో భాగించండి.
+pizza.plain | 06:53.30 | 06:58.07 | అది topping లేని భాగం. మనల్ని అడిగింది topping ఉన్న భాగం గురించి.
+pizza.leftover | 07:04.70 | 07:10.33 | Fraction లో కింద మొత్తం ముక్కలు రాయాలి. మిగిలిపోయిన ముక్కలు మాత్రమే రాయకూడదు.
+pizza.recount | 07:16.25 | 07:20.64 | Topping ఉన్న ముక్కలని ఇంకోసారి జాగ్రత్తగా లెక్కపెట్టండి.
+pizza.pick_explain | 07:30.14 | 07:40.43 | ముందు topping ఉన్న ముక్కలని పైన, మొత్తం ముక్కలని కింద రాయండి. తర్వాత రెండింటినీ వాటి HCF తో భాగిస్తే, simplest form వస్తుంది.
+balance.title | 07:43.81 | 07:46.21 | ఈ ఆట పేరు Balance the Scale.
+balance.big | 07:50.90 | 07:55.52 | Equation అంటే రెండు వైపులా సమానంగా ఉన్న ఒక త్రాసు లాంటిది.
+balance.real | 08:12.62 | 08:26.80 | మూడు ఒకేలాంటి packets, ఇంకో two kilos కలిపితే eleven kilos అనుకోండి. రెండు వైపులా two kilos తీసేస్తే, మూడు packets బరువు nine kilos. అంటే ఒక్కో packet బరువు three kilos.
+balance.tipped | 08:36.36 | 08:46.88 | అయ్యో, త్రాసు ఒక వైపుకి ఒరిగిపోయింది! ఒక్క వైపే మారిస్తే equation తప్పైపోతుంది. ఒక వైపు ఏం చేస్తే, రెండో వైపు కూడా అదే చేయాలి.
+factor.title | 08:50.21 | 08:53.03 | ఈ ఆట పేరు Factor Tree Forest.
+factor.big | 08:57.70 | 09:03.93 | మనుషులకి DNA ఉన్నట్టే, ప్రతి సంఖ్యకి కూడా తనదైన prime factors ఉంటాయి.
+factor.real | 09:12.23 | 09:21.38 | Online security దీని మీదే ఆధారపడి ఉంది. చాలా పెద్ద సంఖ్యలని primes గా విడగొట్టడం computers కి కూడా ఎంతో కష్టం!
+factor.no_divide | 09:26.45 | 09:31.82 | మీరు ఎంచుకున్న prime, ఈ సంఖ్యని పూర్తిగా భాగించదు, remainder మిగులుతుంది.
+factor.tip_2 | 09:38.03 | 09:41.64 | ఇది even సంఖ్య, కాబట్టి దీన్ని two తో భాగించవచ్చు.
+factor.tip_3 | 09:48.97 | 09:57.51 | ఈ సంఖ్యలోని digits అన్నీ కలిపి చూడండి. ఆ మొత్తాన్ని three తో భాగించవచ్చు, కాబట్టి ఈ సంఖ్యని కూడా three తో భాగించవచ్చు.
+factor.tip_5 | 10:04.00 | 10:09.00 | ఈ సంఖ్య చివర five ఉంది, కాబట్టి దీన్ని five తో భాగించవచ్చు.
+factor.tip_big | 10:15.05 | 10:19.37 | ఇప్పుడు seven, eleven, లేదా thirteen తో ప్రయత్నించి చూడండి.
+zeros.title | 10:22.69 | 10:25.17 | ఈ ఆట పేరు Zero Hunter.
+zeros.big | 10:30.50 | 10:34.77 | Graph వెళ్ళి x axis ని తాకే చోట్లనే zeros అంటాం.
+zeros.real | 10:43.97 | 10:56.35 | మనం బంతిని పైకి విసిరితే, దాని ఎత్తు సమయంతో పాటు ఒక quadratic లా మారుతుంది. బంతి ఎప్పుడు నేలని వదిలింది, మళ్ళీ ఎప్పుడు నేలని తాకింది అనేది zeros చెబుతాయి.
+zeros.wrong | 11:04.27 | 11:11.90 | మీరు ఎంచుకున్న రెండు బిందువులు సరిపోలేదు. Curve నిజంగా x axis ని ఎక్కడ దాటుతుందో తెర మీద చూడండి.
+zeros.explain | 11:23.92 | 11:44.06 | గుణిస్తే c, కలిపితే b వచ్చే రెండు సంఖ్యలని వెతకండి. వాటితో polynomial ని రెండు factors గా రాయండి. ప్రతి factor ని zero కి సమానం చేస్తే, మనకి zeros దొరుకుతాయి. చివరగా సరిచూసుకోండి: zeros మొత్తం minus b by a, వాటి product c by a అవ్వాలి.
+lines.title | 11:47.26 | 11:49.98 | ఈ ఆట పేరు Where Lines Meet.
+lines.big | 11:54.75 | 11:59.16 | రెండు equations ఉన్నాయంటే, graph మీద రెండు గీతలు ఉన్నట్టే.
+lines.real | 12:12.88 | 12:26.16 | రెండు adult tickets, ఒక child ticket కలిపి two hundred fifty rupees. ఒక adult ticket, రెండు child tickets కలిపి two hundred rupees. ఈ రెండు గీతలు కలిసే చోటే, రెండు tickets ధరలూ తెలుస్తాయి.
+lines.wrong_parallel | 12:33.60 | 12:39.84 | ఈ రెండు గీతలు parallel గా ఉన్నాయి. అవి ఎప్పటికీ కలవవు, అందుకే వీటికి solution లేదు.
+lines.wrong_none | 12:44.55 | 12:50.25 | ఈ రెండు గీతలు నిజానికి ఒక చోట కలుస్తాయి. ఆ బిందువుని తెర మీద చూడండి.
+lines.wrong_point | 12:56.18 | 12:59.48 | మీరు ఎంచుకున్న బిందువు రెండు గీతల మీదా లేదు.
+lines.explain_parallel | 13:11.88 | 13:29.27 | రెండు equations లో x, y ముందున్న సంఖ్యలని పోల్చి చూడండి. అవి ఒకే ratio లో ఉన్నాయి, కానీ constants మాత్రం ఆ ratio లో లేవు. అంటే slope ఒక్కటే, చోటు వేరు. అందుకే ఇవి parallel lines, వీటికి solution ఉండదు.
+lines.explain_cross | 13:40.84 | 13:59.73 | రెండు గీతలు కలిసే point మన solution. ఆ x, y విలువలని రెండు equations లోనూ పెట్టి సరిచూడండి, రెండూ నిజం అవ్వాలి. ఒక tip: elimination పద్ధతిలో ముందు ఒక coefficient ని సమానం చేసి, తర్వాత ఒక equation నుంచి ఇంకోటి తీసివేయండి.
+cannon.title | 14:03.41 | 14:05.94 | ఈ ఆట పేరు Parabola Cannon.
+cannon.big | 14:10.84 | 14:16.48 | బంతి ఎక్కడ బయలుదేరిందో, ఎక్కడ కింద పడిందో, ఆ రెండు చోట్లనే roots అంటాం.
+cannon.real | 14:23.33 | 14:31.06 | నీళ్ళు చిమ్మే fountains, basketball shots, కొన్ని వంతెనలు, ఇవన్నీ parabola ఆకారంలోనే ఉంటాయి.
+cannon.wrong | 14:38.42 | 14:44.48 | మీరు పెట్టిన చోట్లు సరిపోలేదు. బంతి ఎక్కడి నుంచి ఎక్కడికి వెళ్ళిందో తెర మీద చూడండి.
+cannon.divide | 14:47.63 | 14:54.43 | ముందుగా మొత్తం equation ని x square ముందున్న సంఖ్యతో భాగించండి. అప్పుడు లెక్క సులభం అవుతుంది.
+cannon.explain | 15:04.42 | 15:20.84 | ఇప్పుడు middle term ని విడగొట్టాలి. కావలసిన product, sum రెండూ ఇచ్చే రెండు సంఖ్యలని కనుక్కోండి, అవే మన roots. Formula తో చూసినా, discriminant zero కంటే ఎక్కువ ఉంది, కాబట్టి రెండు వేర్వేరు real roots ఉంటాయి.
+stairs.title | 15:24.90 | 15:27.95 | ఈ ఆట పేరు AP Staircase.
+stairs.big | 15:31.60 | 15:36.42 | ప్రతి మెట్టుకీ ఒకే ఎత్తు మారుతుంది, అదే arithmetic progression.
+stairs.real | 15:50.77 | 16:04.34 | మొదటి వారం fifty rupees దాచుకున్నారు, తర్వాత ప్రతి వారం ten rupees ఎక్కువ దాచారు. ఇరవయ్యో వారానికి nineteen సార్లు పెరుగుతుంది, అంటే ఆ వారం two hundred forty rupees దాస్తారు.
+stairs.n_jumps | 16:13.96 | 16:21.53 | మీరు ఒక అడుగు ఎక్కువ వేశారు. మొదటి మెట్టు మీద మనం ముందే ఉన్నాం, కాబట్టి n minus one అడుగులు చాలు.
+stairs.forgot_a | 16:27.48 | 16:31.73 | మీరు మొదటి మెట్టు ఎత్తు, అంటే a ని కలపడం మర్చిపోయారు.
+stairs.one_short | 16:37.68 | 16:43.39 | మీరు ఒక అడుగు తక్కువ వేశారు. సరిగ్గా n minus one అడుగులు వేయాలి.
+stairs.no_half | 16:51.17 | 16:57.26 | మీరు సగం చేయడం మర్చిపోయారు. Sum formula లో ముందు n by two ఉంటుంది.
+stairs.need_2a | 17:06.01 | 17:09.90 | Bracket లోపల ఒక్క a కాదు, two a ఉండాలి.
+stairs.only_last | 17:17.45 | 17:22.74 | అది చివరి మెట్టు ఎత్తు మాత్రమే. మనకి కావలసింది అన్ని మెట్ల మొత్తం.
+stairs.explain_nth | 17:30.09 | 17:42.18 | Formula గుర్తుపెట్టుకోండి: nth term అంటే a plus, n minus one into d. మొదటి మెట్టు ఎత్తుకి, n minus one సార్లు d ని కలిపితే సమాధానం వస్తుంది.
+stairs.explain_sum | 17:52.99 | 18:09.00 | మొత్తం కావాలంటే, మొదటి term, చివరి term కలిపి, దాన్ని n by two తో గుణించండి. ఇది Gauss చేసిన trick. మొదటిది చివరిదానితో, రెండోది చివరి నుంచి రెండోదానితో జత చేస్తే, ప్రతి జత మొత్తం ఒక్కటే.
+stairs.explain_odd | 18:13.68 | 18:19.77 | ఇక్కడ మెట్ల సంఖ్య odd కాబట్టి, మధ్యలో ఒక మెట్టు మిగులుతుంది. దాన్ని కూడా కలపాలి.
+treasure.title | 18:22.30 | 18:24.24 | ఈ ఆట పేరు Treasure Map.
+treasure.big | 18:29.23 | 18:34.05 | Map మీద ప్రతి చోటుకీ x, y అనే ఒక address ఉంటుంది.
+treasure.real | 18:42.21 | 18:51.43 | మన phone లోని GPS కూడా ఇదే వాడుతుంది. మీకూ, చుట్టూ ఉన్న ప్రతి shop కీ మధ్య ఎంత దూరమో coordinates తోనే లెక్కిస్తుంది.
+treasure.grid_walk | 19:00.37 | 19:08.35 | అది గళ్ళ వెంట అడ్డంగా, నిలువుగా నడిచిన దూరం. నేరుగా వెళ్ళే దారి ఇంకా చిన్నది, అదే hypotenuse!
+treasure.no_root | 19:13.41 | 19:19.03 | చివర్లో square root తీయడం మర్చిపోయారు. మీకు వచ్చింది దూరం కాదు, దాని square.
+treasure.add_squares | 19:24.51 | 19:28.88 | Pythagoras theorem లో వర్గాలని కలపాలి, తీసివేయకూడదు.
+treasure.square_first | 19:34.90 | 19:39.52 | ముందు ప్రతి తేడాని square చేయండి, ఆ తర్వాతే రెండింటినీ కలపండి.
+treasure.dist_explain | 19:47.12 | 19:59.22 | ముందు x ల తేడా, తర్వాత y ల తేడా కనుక్కోండి. రెండింటినీ square చేసి కలపండి. చివరగా దానికి square root తీస్తే, రెండు బిందువుల మధ్య దూరం వస్తుంది.
+treasure.dug_wrong | 20:05.74 | 20:10.56 | మీరు తవ్విన చోట నిధి లేదు. అది ఎక్కడ దాగి ఉందో map మీద చూడండి.
+treasure.swapped | 20:17.81 | 20:25.78 | మీరు m, n లని తారుమారు చేశారు. ఇక్కడ m ఎప్పుడూ అవతల ఉన్న point B తో వెళ్ళాలి.
+treasure.mid_explain | 20:32.36 | 20:41.44 | Midpoint అంటే కేవలం average మాత్రమే. రెండు x లని కలిపి సగం చేయండి, అలాగే రెండు y లని కలిపి సగం చేయండి.
+treasure.sec_explain | 20:56.43 | 21:15.83 | ఇక్కడ section formula వాడాలి. m ని B యొక్క x తో, n ని A యొక్క x తో గుణించి కలపండి. దాన్ని m plus n తో భాగించండి. y కి కూడా ఇలాగే చేయండి. అంటే A నుంచి B కి వెళ్ళే దారిలో, m by m plus n భాగం దగ్గర నిధి ఉంటుంది.
+shadow.title | 21:18.89 | 21:21.53 | ఈ ఆట పేరు Shadow Detective.
+shadow.big | 21:25.07 | 21:30.82 | ఆకారం ఒక్కటే, కానీ size మాత్రం వేరు. వీటినే similar triangles అంటాం.
+shadow.real | 21:38.81 | 21:46.52 | Thales అనే గణిత మేధావి, ఒక కర్ర, దాని నీడ సాయంతోనే Egypt లోని pyramid ఎత్తుని కొలిచారు!
+shadow.flipped | 21:52.09 | 21:58.58 | మీరు ratio ని తిరగేసి రాశారు. రెండు వైపులా ఎత్తుని పైన, నీడని కింద రాయండి.
+shadow.added | 22:05.53 | 22:10.66 | Similar triangles లో కొలతలు multiply అవుతాయి. తేడాని కలిపితే సరిపోదు.
+shadow.same_45 | 22:19.16 | 22:26.48 | ఎత్తు, నీడ రెండూ సమానంగా ఉండేది సూర్యుడు forty five degrees లో ఉన్నప్పుడే. ఇక్కడ అలా లేదు.
+shadow.tower_explain | 22:36.40 | 22:52.68 | సూర్యకిరణాలు రెండింటి మీదా ఒకే angle లో పడుతున్నాయి, అందుకే ఇవి similar triangles. కర్ర ఎత్తుకీ నీడకీ ఉన్న ratio, tower కి కూడా అంతే. కాబట్టి tower నీడని ఆ ratio తో గుణిస్తే, దాని ఎత్తు వస్తుంది.
+shadow.bpt_flipped | 23:05.83 | 23:16.63 | మీ ratio తలకిందులైంది. AD by DB అనేది, AE by EC కి సమానం. అంటే AE ని DB తో గుణించి, AD తో భాగించాలి.
+shadow.bpt_added | 23:25.05 | 23:30.36 | ఈ భుజాలు proportional గా ఉంటాయి. అంటే గుణించాలి, తేడాని కలపకూడదు.
+shadow.bpt_equal | 23:39.72 | 23:48.55 | AD, AE సమానమైతేనే EC, DB కి సమానం అవుతుంది. ఇక్కడ అలా లేదు, కాబట్టి ratio వాడండి.
+shadow.bpt_no_divide | 23:58.31 | 24:05.76 | AE ని DB తో గుణించారు, బాగానే ఉంది. కానీ తర్వాత AD తో భాగించడం మర్చిపోయారు.
+shadow.bpt_check | 24:14.43 | 24:22.96 | మీ సమాధానాన్ని ratio లో పెట్టి సరిచూడండి. AD by DB, AE by EC రెండూ సమానంగా రావాలి.
+shadow.bpt_explain | 24:36.00 | 24:51.49 | DE గీత, BC కి parallel గా ఉంది. Basic Proportionality Theorem ప్రకారం, AD by DB అనేది AE by EC కి సమానం. అందులో మనకి తెలిసిన విలువలు పెడితే, EC దొరుకుతుంది.
+trig.title | 24:54.96 | 24:57.43 | ఈ ఆట పేరు Trig Telescope.
+trig.big | 25:04.67 | 25:09.48 | ఒక angle, ఒక దూరం తెలిస్తే చాలు, ఎంత ఎత్తునైనా కనుక్కోవచ్చు.
+trig.real | 25:17.65 | 25:23.95 | Pilots, surveyors, engineers, వీళ్ళంతా కొండలు, భవనాల ఎత్తుని ఇలాగే కొలుస్తారు.
+trig.used_sin | 25:37.19 | 25:46.00 | Sin వాడాలంటే hypotenuse తెలియాలి, అది మనకి తెలియదు. మనకి తెలిసింది adjacent side, కాబట్టి tan వాడాలి.
+trig.divided | 25:53.92 | 25:59.63 | మీరు భాగించారు. నిజానికి దూరాన్ని tan theta తో గుణిస్తే ఎత్తు వస్తుంది.
+trig.used_cos | 26:13.02 | 26:20.43 | Cos theta అనేది దూరానికీ, మన చూపు వెళ్ళే గీతకీ సంబంధం చెబుతుంది. అది ఎత్తు గురించి చెప్పదు.
+trig.explain | 26:32.05 | 26:45.40 | ఇక్కడ tower ఎత్తు opposite side, మనం నిలబడిన దూరం adjacent side. Tan theta అంటే opposite by adjacent. కాబట్టి దూరాన్ని tan theta తో గుణిస్తే, tower ఎత్తు వస్తుంది.
+sector.title | 26:48.44 | 26:50.84 | ఈ ఆట పేరు Slice the Pie.
+sector.big | 26:56.37 | 27:00.34 | ఒక slice అంటే, మొత్తం circle లో ఒక భాగం మాత్రమే.
+sector.real | 27:09.02 | 27:16.23 | గడియారంలో పెద్ద ముల్లు fifteen minutes లో తిరిగే చోటు చూడండి. అది సరిగ్గా ninety degrees sector.
+sector.cut_wrong | 27:26.99 | 27:37.10 | మీరు కోసిన slice angle సరిపోలేదు. Ninety degrees అంటే circle లో పావు భాగం, one eighty degrees అంటే సగం. ఇది గుర్తుపెట్టుకుని మళ్ళీ కోయండి.
+sector.arc | 27:44.22 | 27:50.88 | మీరు arc length formula వాడారు, అందులో two pi r ఉంటుంది. Area కి pi r square వాడాలి.
+sector.used_180 | 27:58.78 | 28:03.05 | పూర్తి circle అంటే three sixty degrees, one eighty కాదు.
+sector.whole | 28:08.16 | 28:13.10 | అది మొత్తం pie యొక్క area. మనకి అందులో ఒక భాగం మాత్రమే కావాలి.
+sector.explain | 28:20.23 | 28:30.98 | ముందు మొత్తం circle area, అంటే pi r square కనుక్కోండి. తర్వాత దాన్ని theta by three sixty తో గుణించండి. అదే మన slice యొక్క area.
+pour.title | 28:33.98 | 28:36.41 | ఈ ఆట పేరు The Pour Lab.
+pour.big | 28:40.78 | 28:46.51 | Cone, sphere, cylinder, వీటి మధ్య ఒక రహస్య ratio దాగి ఉంది.
+pour.real | 28:52.97 | 29:00.83 | Ice cream cone, cup రెండూ ఒకే వెడల్పు, ఒకే ఎత్తు ఉన్నా, cone లో పట్టేది మాత్రం cup లో one third మాత్రమే.
+pour.cone_2 | 29:09.34 | 29:17.83 | చూడ్డానికి సగం లాగే ఉంది కదా? కానీ cone కిందకి వెళ్ళే కొద్దీ సన్నబడుతుంది, అందుకే అందులో చాలా తక్కువ పడుతుంది.
+pour.cone_4 | 29:27.43 | 29:33.74 | దగ్గరగానే వచ్చారు, కానీ సరిగ్గా మూడు cones కావాలి. ఎందుకంటే cone volume, cylinder లో one third.
+pour.cone_half | 29:41.01 | 29:45.48 | Cone లో సగం కంటే తక్కువే పడుతుంది. అది సరిగ్గా one third.
+pour.cone_explain | 29:58.03 | 30:08.39 | Cylinder volume అంటే pi r square h. Cone volume అందులో one third. అందుకే మూడు cones నీళ్ళు పోస్తే, ఒక cylinder పూర్తిగా నిండుతుంది.
+pour.sphere_half | 30:14.78 | 30:19.14 | మీరు అనుకున్న దానికంటే sphere చాలా లావుగా ఉంటుంది!
+pour.sphere_3q | 30:27.13 | 30:33.96 | అది కొంచెం ఎక్కువైంది. Four by three pi r cube ని, two pi r cube తో భాగించి చూడండి.
+pour.sphere_third | 30:40.63 | 30:43.93 | అది cone కి సంబంధించిన ratio, sphere ది కాదు.
+pour.sphere_explain | 30:57.21 | 31:11.15 | Sphere volume four by three pi r cube. దాన్ని చుట్టిన cylinder volume two pi r cube. మొదటిదాన్ని రెండోదానితో భాగిస్తే two thirds వస్తుంది. ఇది Archimedes కి ఎంతో ఇష్టమైన ఫలితం!
+pour.hemi_half | 31:19.19 | 31:27.88 | సగం కాదు. Hemisphere volume two thirds pi r cube, cylinder volume pi r cube. రెండింటినీ పోల్చి చూడండి.
+pour.hemi_third | 31:34.65 | 31:41.15 | అది cone యొక్క ratio. Hemisphere ఇంకా ఉబ్బెత్తుగా ఉంటుంది, కాబట్టి ఎక్కువ పడుతుంది.
+pour.hemi_1 | 31:47.20 | 31:52.54 | Hemisphere మొత్తం cylinder ని నింపలేదు, మూలల దగ్గర ఖాళీ మిగిలిపోతుంది.
+pour.hemi_explain | 32:01.66 | 32:13.18 | Cylinder ఎత్తు r కి సమానం, కాబట్టి దాని volume pi r cube. Hemisphere volume two thirds pi r cube. అంటే cylinder లో two thirds భాగం నిండుతుంది.
+pour.calc_cyl | 32:20.02 | 32:25.68 | మీకు వచ్చింది cylinder volume. Cone కావాలంటే అందులో one third తీసుకోవాలి.
+pour.calc_square | 32:33.17 | 32:37.87 | Radius ని square చేయడం మర్చిపోయారు. Seven square అంటే forty nine.
+pour.calc_both | 32:44.16 | 32:49.70 | ముందు pi r square h లెక్కించండి, తర్వాత అందులో one third తీసుకోండి.
+pour.calc_explain | 32:58.65 | 33:11.58 | Cone volume అంటే one third pi r square h. Pi బదులు twenty two by seven పెట్టండి, radius ని square చేయండి, ఎత్తుతో గుణించండి. చివరగా three తో భాగిస్తే సమాధానం వస్తుంది.
+seesaw.title | 33:14.88 | 33:17.14 | ఈ ఆట పేరు Mean Seesaw.
+seesaw.big | 33:21.48 | 33:25.59 | Mean అంటే, అన్ని విలువలూ సమానంగా తూగే balance point.
+seesaw.real | 33:32.49 | 33:38.92 | Cricket లో batter యొక్క average కూడా ఇదే. మొత్తం runs ని, ఆడిన innings సంఖ్యతో భాగిస్తాం.
+seesaw.push_right | 33:52.05 | 34:02.19 | ఇంకా balance అవ్వలేదు. కుడి వైపు బరువు ఎక్కువగా ఉంది, కాబట్టి pivot ని కుడి వైపుకి జరపండి. లేదా అన్ని విలువలూ కలిపి, ఎన్ని ఉన్నాయో దానితో భాగించండి. (first sentence taken from seesaw.push_left)
+seesaw.push_left | 34:12.93 | 34:24.00 | ఇంకా balance అవ్వలేదు. ఎడమ వైపు బరువు ఎక్కువగా ఉంది, కాబట్టి pivot ని ఎడమ వైపుకి జరపండి. లేదా అన్ని విలువలూ కలిపి, ఎన్ని ఉన్నాయో దానితో భాగించండి.
+prob.title | 34:27.40 | 34:29.97 | ఈ ఆట పేరు Probability Lab.
+prob.big | 34:36.08 | 34:42.46 | Probability అంటే, మనకి కావలసిన outcomes ని మొత్తం outcomes తో భాగించడమే.
+prob.real | 34:51.49 | 35:00.47 | వర్షం పడే chance seventy percent అన్నారంటే, probability zero point seven అని అర్థం. కాబట్టి గొడుగు తీసుకెళ్ళడం మర్చిపోకండి!
+prob.spin_others | 35:08.05 | 35:13.79 | కింద మొత్తం sectors సంఖ్య రాయాలి. మిగిలిన రంగుల sectors మాత్రమే రాయకూడదు.
+prob.spin_not | 35:18.96 | 35:24.85 | అది ఆ రంగు రాకుండా ఉండే probability. మనల్ని అడిగింది ఆ రంగు వచ్చే probability.
+prob.spin_quarter | 35:34.69 | 35:41.75 | నాలుగు రంగులు ఉన్నా, అన్నింటికీ sectors సమానంగా లేవు. అందుకే వాటి అవకాశం కూడా సమానం కాదు.
+prob.bag_blue | 35:50.52 | 35:57.35 | అది blue marble వచ్చే probability. Blue కాకుండా ఉండాలంటే, one నుంచి దాన్ని తీసివేయాలి.
+prob.bag_total | 36:03.30 | 36:08.04 | కింద మొత్తం marbles సంఖ్య రాయాలి, కొన్ని రంగులవి మాత్రమే కాదు.
+prob.bag_colours | 36:15.32 | 36:22.56 | ఇక్కడ ఒక్కో రంగు marbles ఒక్కో సంఖ్యలో ఉన్నాయి. కాబట్టి రంగులని కాదు, marbles ని లెక్కపెట్టండి.
+prob.bag_recount | 36:29.32 | 36:33.23 | Green marbles ని ఇంకోసారి జాగ్రత్తగా లెక్కపెట్టండి.
+prob.dice_sums | 36:44.87 | 36:53.36 | మొత్తం eleven రకాల sums రావచ్చు, కానీ వాటన్నింటికీ ఒకే అవకాశం ఉండదు. అందుకే thirty six జతలని లెక్కపెట్టాలి.
+prob.dice_12 | 37:02.22 | 37:09.91 | రెండు dice వేస్తే, six ని six తో గుణించాలి. అంటే thirty six outcomes వస్తాయి, twelve కాదు.
+prob.dice_order | 37:19.37 | 37:25.49 | ఇక్కడ వరుస ముఖ్యం. Two, five వేరు, five, two వేరు. రెండింటినీ లెక్కపెట్టాలి.
+prob.dice_explain | 37:35.24 | 37:45.96 | రెండు dice కి మొత్తం thirty six జతలు వస్తాయి, అన్నింటికీ సమాన అవకాశం ఉంది. మనకి కావలసిన sum ఇచ్చే జతలని లెక్కపెట్టి, thirty six తో భాగించండి.
+prob.explain | 37:55.48 | 38:07.35 | కావలసిన వాటిని లెక్కపెట్టి, మొత్తం సంఖ్యతో భాగించండి, అదే probability. మనం four hundred సార్లు చేసిన experiment ఫలితంతో కూడా దీన్ని పోల్చి చూడండి!
+ratios.title | 38:10.30 | 38:12.64 | ఈ ఆట పేరు Ratio Lab.
+ratios.big | 38:18.64 | 38:23.92 | ప్రతి right triangle లో మూడు ratios దాగి ఉంటాయి: sin, cos, tan.
+ratios.real | 38:30.94 | 38:37.78 | Ramps, ఇంటి పైకప్పు వాలు, మెట్లు, వీటన్నింటినీ tan theta ఆధారంగానే design చేస్తారు.
+ratios.fix_hyp | 38:45.96 | 38:52.12 | Hypotenuse ఎప్పుడూ right angle కి ఎదురుగా ఉంటుంది. అన్నింటికంటే పొడవైన side అదే.
+ratios.fix_opp | 39:01.04 | 39:06.84 | Opposite side అంటే theta కి ఎదురుగా ఉండేది. అది theta ని తాకదు.
+ratios.fix_adj | 39:15.60 | 39:21.82 | Adjacent side అంటే theta ని తాకుతూ ఉండేది, కానీ అది hypotenuse కాదు.
+ratios.thats_sin | 39:30.16 | 39:35.02 | మీరు ఎంచుకున్నది sin theta, అంటే opposite by hypotenuse.
+ratios.thats_cos | 39:43.14 | 39:47.89 | మీరు ఎంచుకున్నది cos theta, అంటే adjacent by hypotenuse.
+ratios.thats_tan | 39:55.66 | 40:00.55 | మీరు ఎంచుకున్నది tan theta, అంటే opposite by adjacent.
+ratios.flip_sin | 40:09.56 | 40:17.98 | మీరు తిరగేసి రాశారు, అది cosec theta అవుతుంది. Sin theta లో opposite పైన, hypotenuse కింద ఉండాలి.
+ratios.flip_cos | 40:26.64 | 40:34.66 | మీరు తిరగేసి రాశారు, అది sec theta అవుతుంది. Cos theta లో adjacent పైన, hypotenuse కింద ఉండాలి.
+ratios.flip_tan | 40:43.20 | 40:51.47 | మీరు తిరగేసి రాశారు, అది cot theta అవుతుంది. Tan theta లో opposite పైన, adjacent కింద ఉండాలి.
+ratios.explain_sin | 41:00.96 | 41:08.96 | Sin theta కావాలంటే, opposite side ని hypotenuse తో భాగించండి. రెండు విలువలూ త్రిభుజం మీదే ఉన్నాయి.
+ratios.explain_cos | 41:18.02 | 41:26.47 | Cos theta కావాలంటే, adjacent side ని hypotenuse తో భాగించండి. రెండు విలువలూ త్రిభుజం మీదే ఉన్నాయి.
+ratios.explain_tan | 41:34.52 | 41:42.18 | Tan theta కావాలంటే, opposite side ని adjacent side తో భాగించండి. రెండు విలువలూ త్రిభుజం మీదే ఉన్నాయి.
+ratios.is_sin30 | 41:51.19 | 41:55.76 | మీరు ఎంచుకున్న విలువ sin thirty ది. మనల్ని అడిగింది అది కాదు.
+ratios.is_sin45 | 42:05.76 | 42:10.04 | మీరు ఎంచుకున్న విలువ sin forty five ది. మనల్ని అడిగింది అది కాదు.
+ratios.is_sin60 | 42:20.89 | 42:26.03 | మీరు ఎంచుకున్న విలువ sin sixty ది. మనల్ని అడిగింది అది కాదు.
+ratios.is_tan30 | 42:36.08 | 42:40.83 | మీరు ఎంచుకున్న విలువ tan thirty ది. మనల్ని అడిగింది అది కాదు.
+ratios.is_tan45 | 42:49.21 | 42:54.31 | మీరు ఎంచుకున్న విలువ tan forty five ది. మనల్ని అడిగింది అది కాదు.
+ratios.is_tan60 | 43:03.89 | 43:08.58 | మీరు ఎంచుకున్న విలువ tan sixty ది. మనల్ని అడిగింది అది కాదు.
+ratios.sin30 | 43:18.85 | 43:26.73 | ఈ త్రిభుజంలో thirty degrees కి ఎదురుగా one ఉంది, hypotenuse two. అందుకే sin thirty విలువ one by two.
+ratios.sin45 | 43:38.34 | 43:47.46 | ఈ త్రిభుజంలో forty five degrees కి ఎదురుగా one ఉంది, hypotenuse root two. అందుకే sin forty five విలువ one by root two.
+ratios.sin60 | 43:59.41 | 44:08.30 | ఈ త్రిభుజంలో sixty degrees కి ఎదురుగా root three ఉంది, hypotenuse two. అందుకే sin sixty విలువ root three by two.
+ratios.cos30 | 44:19.24 | 44:27.14 | ఈ త్రిభుజంలో thirty degrees పక్కన root three ఉంది, hypotenuse two. అందుకే cos thirty విలువ root three by two.
+ratios.cos45 | 44:38.05 | 44:47.09 | ఈ త్రిభుజంలో forty five degrees పక్కన one ఉంది, hypotenuse root two. అందుకే cos forty five విలువ one by root two.
+ratios.cos60 | 44:57.10 | 45:04.65 | ఈ త్రిభుజంలో sixty degrees పక్కన one ఉంది, hypotenuse two. అందుకే cos sixty విలువ one by two.
+ratios.tan30 | 45:15.27 | 45:23.34 | ఈ త్రిభుజంలో thirty degrees కి ఎదురుగా one, పక్కన root three ఉన్నాయి. అందుకే tan thirty విలువ one by root three.
+ratios.tan45 | 45:33.45 | 45:41.10 | ఈ త్రిభుజంలో forty five degrees కి ఎదురుగా one, పక్కన కూడా one ఉన్నాయి. అందుకే tan forty five విలువ one.
+ratios.tan60 | 45:51.82 | 45:59.40 | ఈ త్రిభుజంలో sixty degrees కి ఎదురుగా root three, పక్కన one ఉన్నాయి. అందుకే tan sixty విలువ root three.
+ratios.id_not_minus | 46:09.69 | 46:15.81 | Cos theta అంటే one minus sin theta కాదు. వాటి వర్గాలని కలిపితేనే one వస్తుంది.
+ratios.id_cosec | 46:24.32 | 46:28.73 | మీరు ఎంచుకున్నది cosec theta, అంటే one by sin theta.
+ratios.id_explain | 46:38.42 | 46:52.78 | One నుంచి sin square theta ని తీసివేస్తే, cos square theta వస్తుంది. దానికి square root తీస్తే cos theta దొరుకుతుంది. Pythagoras theorem తో adjacent side కనుక్కుని, మీ సమాధానాన్ని సరిచూసుకోండి.
+tangent.title | 46:56.05 | 46:58.36 | ఈ ఆట పేరు Tangent Touch.
+tangent.big | 47:04.00 | 47:09.11 | Tangent అంటే, circle ని సరిగ్గా ఒకే ఒక్క బిందువు దగ్గర తాకే గీత.
+tangent.real | 47:15.98 | 47:24.87 | Cycle చక్రాన్ని చూడండి. అది road ని ఒక్క బిందువు దగ్గరే తాకుతుంది. అంటే ఆ road, చక్రానికి ఒక tangent!
+tangent.not_90 | 47:35.88 | 47:44.91 | ఇక్కడ angle ninety degrees కాదు. Radius, tangent కలిసేది A, B అనే points దగ్గర. అక్కడే ninety degrees ఉంటుంది.
+tangent.same_angle | 47:54.64 | 48:05.48 | Angle AOB, angle APB రెండూ సమానం కావు. OAPB అనే quadrilateral లో, నాలుగు angles మొత్తం three sixty degrees అని గుర్తుంచుకోండి.
+tangent.half_angle | 48:12.72 | 48:18.16 | అది angle AOP మాత్రమే, అంటే మనకి కావలసిన angle లో సగం.
+tangent.forgot_90s | 48:26.64 | 48:31.84 | A, B దగ్గర ఉన్న రెండు ninety degrees ని తీసివేయడం మర్చిపోయారు.
+tangent.angle_explain | 48:46.44 | 49:06.40 | Radius ఎప్పుడూ tangent కి perpendicular గా ఉంటుంది, అందుకే A, B దగ్గర ninety degrees. Three sixty నుంచి ఆ రెండు ninety లనీ, P దగ్గర ఉన్న angle నీ తీసివేస్తే, angle AOB వస్తుంది. ఇంకో విషయం: ఒకే బిందువు నుంచి గీసిన రెండు tangents పొడవు సమానం.
+tangent.not_minus | 49:18.37 | 49:29.40 | OP నుంచి radius ని తీసివేస్తే సరిపోదు. ఎందుకంటే O, T, P ఒకే గీత మీద లేవు. Triangle OTP లో Pythagoras theorem వాడండి.
+tangent.op_hyp | 49:39.31 | 49:47.67 | ఇక్కడ OP అనేది hypotenuse. అందుకే వర్గాలని కలపకూడదు, OP square నుంచి OT square ని తీసివేయాలి.
+tangent.too_long | 49:55.42 | 50:01.53 | ఇది చాలా ఎక్కువైంది. OP hypotenuse కాబట్టి, PT దానికంటే చిన్నగానే ఉండాలి.
+tangent.len_explain | 50:12.98 | 50:26.29 | T దగ్గర radius, tangent కి perpendicular గా ఉంది. అంటే OTP ఒక right triangle. OP square నుంచి OT square తీసివేసి, దానికి square root తీస్తే, PT పొడవు వస్తుంది.
+frog.coach_0 | 50:33.54 | 50:37.74 | కప్ప ఏ ఆకు మీద దిగుతుందో ఊహించి, దాని మీద నొక్కండి!
+frog.coach_1 | 50:44.66 | 50:50.08 | ఏ వైపుకి దూకాలి, ఎన్ని సార్లు దూకాలి? ఒకసారి బాగా ఆలోచించండి.
+frog.coach_2 | 50:56.47 | 51:00.29 | రెండు minus గుర్తులు పక్కపక్కన ఉంటే కొంచెం జాగ్రత్త!
+frog.coach_3 | 51:06.36 | 51:09.16 | మీకు ఇది బాగా అర్థమవుతోంది, super!
+frog.coach_4 | 51:16.12 | 51:19.10 | ఇదే చివరి round. మీ సత్తా చూపించండి!
+pizza.coach_serve | 51:27.08 | 51:31.62 | ముక్కల మీద tap చేసి toppings వేయండి. తర్వాత serve చేయండి!
+pizza.coach_pick | 51:40.02 | 51:46.49 | ఈ pizza ఏ fraction ని చూపిస్తోంది? Simplest form లో చెప్పండి.
+balance.coach | 51:55.27 | 52:01.98 | ఎడమ వైపు ఒక్క bag మాత్రమే మిగలాలి. గుర్తుంచుకోండి, రెండు వైపులా ఒకే మార్పు చేయాలి!
+factor.coach | 52:08.48 | 52:15.77 | మెరుస్తున్న సంఖ్యని భాగించే prime ని ఎంచుకోండి. ప్రతి ఆకు prime అయ్యే వరకు చెట్టుని పెంచండి!
+zeros.coach | 52:24.36 | 52:30.53 | Graph దాగి ఉంది! లెక్క చేసి, అది x axis ని దాటే రెండు చోట్ల మీద నొక్కండి.
+lines.coach_0 | 52:38.90 | 52:43.62 | ముందు సాధించండి. తర్వాత రెండు గీతలు కలిసే బిందువు మీద నొక్కండి.
+lines.coach_1 | 52:51.94 | 52:57.00 | అసలు ఈ రెండు గీతలు కలుస్తాయా? ఒకసారి ratios చూసి చెప్పండి!
+cannon.coach | 53:06.22 | 53:13.95 | Equation ని సాధించండి. బంతి బయలుదేరే చోట జెండా, కింద పడే చోట basket పెట్టి, fire నొక్కండి!
+stairs.coach_sum | 53:21.92 | 53:25.43 | అన్ని మెట్ల ఎత్తు కలిపితే మొత్తం ఎంత అవుతుందో చెప్పండి.
+stairs.coach_nth | 53:32.81 | 53:36.53 | దూరంగా ఉన్న ఆ మెట్టు ఎత్తు ఎంత ఉంటుందో చెప్పండి.
+treasure.coach_dig | 53:45.68 | 53:49.90 | నిధి ఎక్కడ దాగి ఉందో, ఆ బిందువు మీద నొక్కి తవ్వండి!
+treasure.coach_ratio | 53:58.92 | 54:03.93 | ఈసారి ratio clue ఇచ్చాం! దారిని సరైన ratio లో విభజించండి.
+treasure.coach_dist | 54:12.35 | 54:15.81 | నేరుగా వెళ్తే ఈ రెండు చోట్ల మధ్య దూరం ఎంత?
+treasure.coach_last | 54:23.67 | 54:27.09 | ఇదే చివరి నిధి. Clue ని జాగ్రత్తగా చదవండి!
+shadow.coach_tower | 54:35.66 | 54:40.73 | కర్ర నీడ సాయంతో tower ఎత్తు కనుక్కోండి. పైకి ఎక్కడం మాత్రం కుదరదు!
+shadow.coach_bpt | 54:49.43 | 54:54.14 | ఎర్ర గీత కింది base కి parallel గా ఉంది. Thales theorem వాడండి!
+trig.coach | 55:02.42 | 55:10.26 | Slider ని జరిపి, telescope ని tower పై భాగానికి గురిపెట్టండి. Ratios ఎలా మారుతున్నాయో గమనించండి!
+trig.locked | 55:17.76 | 55:23.79 | గురి సరిగ్గా కుదిరింది! Angle of elevation తెలిసింది. ఇప్పుడు tower ఎత్తు ఎంతో చెప్పండి.
+sector.coach | 55:32.14 | 55:38.33 | ఎర్ర handle ని తిప్పి, అడిగిన angle లో slice కోయండి. తర్వాత దాని area కనుక్కోండి!
+sector.cut_ok | 55:48.05 | 55:54.80 | Slice ని సరిగ్గా కోశారు! ఇప్పుడు దాని area ఎంత? Pi విలువ twenty two by seven తీసుకోండి.
+pour.coach | 56:01.82 | 56:07.12 | ముందు మీ అంచనా చెప్పండి. తర్వాత నీళ్ళు పోసి, అది నిజమో కాదో చూద్దాం!
+seesaw.coach | 56:16.47 | 56:22.50 | Seesaw సమానంగా నిలిచే వరకు పసుపు pivot ని జరపండి. ఆ చోటే mean!
+prob.coach | 56:30.65 | 56:36.74 | ముందు probability ఎంతో ఊహించండి. తర్వాత వందల సార్లు experiment చేసి చూద్దాం!
+ratios.coach_sides | 56:47.70 | 56:54.63 | ముందు భుజాలని గుర్తించాలి. నేను అడిగిన వరుసలో వాటిని tap చేయండి, తర్వాత ratio కనుక్కుందాం.
+ratios.coach_exact | 57:03.27 | 57:07.13 | ఈ special triangle ని చూసి, సరైన విలువ చెప్పండి.
+ratios.coach_identity | 57:16.78 | 57:22.73 | Sin square theta plus cos square theta equals one అనే identity ని ఇక్కడ వాడండి.
+ratios.tap_hyp | 57:28.96 | 57:32.29 | ఇప్పుడు hypotenuse మీద tap చేయండి.
+ratios.tap_opp | 57:43.33 | 57:46.74 | ఇప్పుడు theta కి opposite side మీద tap చేయండి.
+ratios.tap_adj | 57:55.42 | 57:59.18 | ఇప్పుడు theta కి adjacent side మీద tap చేయండి.
+ratios.named_sin | 58:10.57 | 58:16.56 | భుజాలన్నీ గుర్తించారు! Sin theta అంటే opposite by hypotenuse. మరి విలువ ఎంత?
+ratios.named_cos | 58:27.85 | 58:34.69 | భుజాలన్నీ గుర్తించారు! Cos theta అంటే adjacent by hypotenuse. మరి విలువ ఎంత?
+ratios.named_tan | 58:45.37 | 58:51.37 | భుజాలన్నీ గుర్తించారు! Tan theta అంటే opposite by adjacent. మరి విలువ ఎంత?
+tangent.coach_ruler | 59:01.57 | 59:07.10 | Slider తో ruler ని తిప్పండి. అది circle ని ఒకే ఒక్క బిందువు దగ్గర తాకాలి.
+tangent.coach_corners | 59:17.85 | 59:24.54 | Radius, tangent కలిసే రెండు మూలల మీద tap చేయండి. అక్కడ ninety degrees ఉంటుంది!
+tangent.both_90 | 59:35.04 | 59:44.54 | రెండూ ninety degrees! ఇప్పుడు OAPB లోని నాలుగు angles మొత్తం three sixty degrees అవుతుంది. మరి angle AOB ఎంత?
+tangent.found | 59:53.11 | 59:59.72 | Tangent దొరికింది! T దగ్గర ninety degrees చూడండి. ఇప్పుడు PT పొడవు ఎంతో చెప్పండి.
