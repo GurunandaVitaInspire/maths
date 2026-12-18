@@ -1,0 +1,295 @@
+clip | start | end | match | heard in the recording
+voice_on | 00:03.88 | 00:08.89 | 1.00 | Voice explanations are on, I will explain every mistake
+good_1 | 00:08.98 | 00:10.09 | 1.00 | Brilliant,
+good_2 | 00:10.18 | 00:11.70 | 0.86 | nail it,
+good_3 | 00:11.87 | 00:13.24 | 1.00 | great thinking,
+good_4 | 00:13.38 | 00:14.97 | 1.00 | spot on,
+good_5 | 00:15.07 | 00:16.39 | 1.00 | excellent,
+good_6 | 00:16.58 | 00:19.37 | 0.97 | super, you are on fire
+good_7 | 00:19.47 | 00:22.85 | 1.00 | Wonderful, that's exactly right,
+good_8 | 00:23.00 | 00:25.79 | 1.00 | fantastic work, keep it coming
+why | 00:25.94 | 00:27.36 | 1.00 | Let's see why,
+why_2 | 00:27.49 | 00:30.74 | 1.00 | not quite Let's look at it together.
+why_3 | 00:30.90 | 00:33.78 | 1.00 | Almost there. Here's what happened.
+why_4 | 00:33.88 | 00:36.38 | 1.00 | Good try. Let's find the slip.
+why_5 | 00:36.67 | 00:40.25 | 0.94 | That's not it. Let me show you.
+next_1 | 00:40.35 | 00:43.62 | 1.00 | Now you know the trick. Let's try the next one.
+next_2 | 00:43.71 | 00:47.32 | 1.00 | Remember this and the next round will be easy.
+next_3 | 00:47.47 | 00:51.28 | 0.97 | Mistakes help us learn. You have got this.
+result_0 | 00:51.47 | 00:55.33 | 1.00 | Keep going. Every expert was once a beginner.
+result_1 | 00:55.47 | 00:56.63 | 1.00 | Good start.
+result_2 | 00:56.75 | 00:58.24 | 1.00 | Great run.
+result_3 | 00:58.37 | 01:01.52 | 1.00 | Perfect trail. Amazing work.
+score_0 | 01:01.71 | 01:04.88 | 1.00 | You scored 0 out of 50.
+score_5 | 01:05.07 | 01:08.77 | 1.00 | You scored 5 out of 50.
+score_10 | 01:09.00 | 01:11.98 | 1.00 | You scored 10 out of 50.
+score_15 | 01:12.11 | 01:14.38 | 1.00 | You scored 15 out of 50.
+score_20 | 01:14.51 | 01:17.76 | 1.00 | You scored 20 out of 50.
+score_25 | 01:17.88 | 01:20.86 | 1.00 | You scored 25 out of 50.
+score_30 | 01:21.00 | 01:23.89 | 1.00 | You scored 30 out of 50.
+score_35 | 01:24.03 | 01:26.82 | 1.00 | You scored 35 out of 50.
+score_40 | 01:26.99 | 01:29.75 | 1.00 | You scored 40 out of 50.
+score_45 | 01:29.86 | 01:33.03 | 1.00 | You scored 45 out of 50.
+score_50 | 01:33.15 | 01:36.18 | 1.00 | You scored 50 out of 50.
+frog.title | 01:41.32 | 01:42.97 | 1.00 | Integer frog.
+frog.big | 01:43.15 | 01:45.16 | 1.00 | Adding means hopping.
+frog.real | 01:45.33 | 01:54.52 | 1.00 | The temperature is minus 4 degrees And it rises by 6 Hop 6 to the right And you reach 2 degrees
+frog.right_1 | 01:54.67 | 01:58.35 | 1.00 | Right You followed every hop on the number line
+frog.right_2 | 01:58.52 | 02:05.70 | 1.00 | Exactly Plus moves right Minus moves left And you kept track perfectly
+frog.coach_0 | 02:05.87 | 02:09.40 | 1.00 | Click the lily pad Where the frog will land
+frog.coach_1 | 02:09.56 | 02:13.36 | 1.00 | Think which direction And how many hops
+frog.coach_2 | 02:13.57 | 02:15.75 | 1.00 | Careful with the double minus
+frog.coach_3 | 02:15.87 | 02:18.47 | 0.98 | You are getting the hang of it
+frog.coach_4 | 02:18.68 | 02:21.68 | 1.00 | Last pond Make it count
+frog.wrong | 02:21.78 | 02:26.21 | 1.00 | That's not where the frog landed Let's follow the hops
+frog.add_pos | 02:26.35 | 02:32.28 | 1.00 | Start at the first number Adding a positive number means Hopping to the right
+frog.add_neg | 02:32.42 | 02:38.63 | 1.00 | Start at the first number Adding a negative number means Hopping to the left
+frog.sub_pos | 02:38.75 | 02:44.39 | 1.00 | Start at the first number Subtracting a positive number means hopping to the left
+frog.sub_neg | 02:44.59 | 02:50.88 | 1.00 | Subtracting a negative number flips the direction So the frog hops to the right
+frog.tip | 02:51.08 | 02:57.14 | 1.00 | Tip you added instead of subtracting A minus sign means hop the opposite way
+pizza.title | 03:02.23 | 03:04.16 | 1.00 | Pizza fractions
+pizza.big | 03:04.35 | 03:07.75 | 1.00 | Same pizza Different cuts
+pizza.real | 03:07.87 | 03:13.28 | 1.00 | Eating 2 of 8 slices is the same as eating 1 quarter of the pizza
+pizza.right_1 | 03:13.38 | 03:19.43 | 1.00 | Yes, same amount of pizza, just cut into a different number of slices
+pizza.right_2 | 03:19.57 | 03:24.08 | 1.00 | Perfect, top over bottom, simplified all the way
+pizza.coach_serve | 03:24.22 | 03:28.07 | 1.00 | Tap slices to add toppings, then serve
+pizza.coach_pick | 03:28.19 | 03:32.31 | 1.00 | Which fraction is this pizza in its simplest form?
+pizza.serve_wrong | 03:32.44 | 03:36.26 | 1.00 | The fraction you topped is not the one that was ordered
+pizza.serve_explain | 03:36.43 | 03:46.62 | 1.00 | Each big part was cut into smaller slices Multiply the top and the bottom by the same number And you get an equal fraction
+pizza.serve_slip | 03:46.76 | 03:53.89 | 1.00 | Common slip, you shaded the top number as slices But these slices are smaller than the big parts
+pizza.not_simple | 03:54.03 | 04:01.10 | 1.00 | Your fraction is correct but not simplified Divide the top and the bottom by their HCF
+pizza.plain | 04:01.32 | 04:04.72 | 1.00 | That's the plain part, not the topped part
+pizza.leftover | 04:04.91 | 04:10.75 | 1.00 | The bottom must be the total number of slices, not the leftover slices.
+pizza.recount | 04:10.93 | 04:14.51 | 1.00 | Count again carefully how many slices are topped.
+pizza.pick_explain | 04:14.68 | 04:22.98 | 1.00 | Topped slices over total slices gives the fraction. Then divide both by their HCF to simplify it.
+balance.title | 04:28.34 | 04:30.14 | 1.00 | Balance the scale.
+balance.big | 04:30.28 | 04:33.98 | 1.00 | An equation is a balanced scale.
+balance.real | 04:34.20 | 04:47.52 | 1.00 | 3 equal packets plus 2 kilograms weigh 11 kilograms. Remove 2 kilograms from each side, so 3 packets weigh 9 kilograms and 1 packet weighs 3 kilograms.
+balance.right_1 | 04:47.70 | 04:51.76 | 1.00 | Balanced. You did the same thing to both sides.
+balance.right_2 | 04:51.95 | 04:57.75 | 1.00 | Well done. Keeping both sides equal is the whole secret of solving equations.
+balance.coach | 04:57.95 | 05:03.87 | 1.00 | Get one bag alone on the left. Make the same move on both sides.
+balance.tipped | 05:04.02 | 05:11.91 | 0.99 | The scale tipped, changing only one side breaks the equal sign Whatever you do to one side, do to the other
+factor.title | 05:18.21 | 05:20.25 | 1.00 | Factor Tree Forest
+factor.big | 05:20.43 | 05:22.96 | 1.00 | Every number has a prime DNA
+factor.real | 05:23.07 | 05:29.57 | 1.00 | Online security relies on how hard it is to split huge numbers into primes
+factor.right_1 | 05:29.78 | 05:35.67 | 1.00 | Great split Keep going until every branch ends in a prime
+factor.right_2 | 05:35.81 | 05:40.86 | 1.00 | Correct That prime divides the number with nothing left over
+factor.coach | 05:41.01 | 05:44.40 | 1.00 | Pick a prime axe that divides the glowing number
+factor.no_divide | 05:44.40 | 05:48.02 | 0.98 | That prime does not divide this number
+factor.tip_2 | 05:48.11 | 05:51.12 | 1.00 | The number is even, so 2 works
+factor.tip_3 | 05:51.32 | 05:56.33 | 1.00 | Its digits add up to a multiple of 3, so 3 works
+factor.tip_5 | 05:56.52 | 06:00.60 | 1.00 | It ends in 0 or 5, so 5 works
+factor.tip_big | 06:00.77 | 06:04.43 | 1.00 | Try 7, 11 or 13
+zeros.title | 06:09.46 | 06:10.81 | 1.00 | Zero Hunter
+zeros.big | 06:10.99 | 06:15.15 | 1.00 | Zeros are where the graph touches the x-axis
+zeros.real | 06:15.32 | 06:22.40 | 1.00 | A ball's height is a quadratic in time Its zeros tell you when it leaves the ground and when it lands
+zeros.right_1 | 06:22.58 | 06:27.20 | 1.00 | Yes, the curve crosses the x-axis exactly there
+zeros.right_2 | 06:27.31 | 06:31.88 | 1.00 | Spot on Those are the two zeros of the quadratic
+zeros.coach | 06:32.04 | 06:38.06 | 1.00 | The graph is hidden Click the two spots on the x-axis where it will cross
+zeros.wrong | 06:38.20 | 06:42.41 | 0.99 | Those are not the points where the curve crosses the x-axis
+zeros.explain | 06:42.60 | 06:56.37 | 0.99 | Find two numbers that multiply to the constant term And add up to the middle coefficient Then factorize Check the sum of the zeros is minus b over a And the product is c over a
+lines.title | 07:02.35 | 07:04.39 | 1.00 | Where Lines Meet
+lines.big | 07:04.61 | 07:07.90 | 1.00 | Two equations make two lines
+lines.real | 07:08.04 | 07:19.91 | 1.00 | Two adult tickets and one child ticket cost 250 rupees One adult and two child tickets cost 200 rupees The crossing point gives both prices
+lines.right_1 | 07:20.12 | 07:24.81 | 1.00 | Correct, that point sits on both lines at once
+lines.right_2 | 07:24.99 | 07:28.99 | 1.00 | Well spotted Both equations agree at that point.
+lines.coach_0 | 07:29.14 | 07:33.41 | 1.00 | Solve. Then click the grid point where both lines cross.
+lines.coach_1 | 07:33.55 | 07:38.32 | 1.00 | Hmm, could these lines even meet? Check the ratios.
+lines.wrong_parallel | 07:38.51 | 07:43.50 | 1.00 | These lines are parallel. They never cross. So there is no solution.
+lines.wrong_none | 07:43.71 | 07:46.41 | 1.00 | These lines do cross.
+lines.wrong_point | 07:46.58 | 07:49.80 | 0.98 | That point is not on both lines.
+lines.explain_parallel | 07:49.95 | 08:00.93 | 1.00 | The x and y coefficients are in the same ratio. But the constants are not. Same slope, different position, so the lines are parallel and there is no solution.
+lines.explain_cross | 08:01.09 | 08:11.68 | 1.00 | Here is where the lines cross. Check the point in both equations. Tip, for elimination, match one coefficient, then subtract the equations.
+cannon.title | 08:17.09 | 08:18.67 | 0.96 | Parabola Canon.
+cannon.big | 08:18.83 | 08:23.29 | 1.00 | The roots are where the flight starts and where it lands.
+cannon.real | 08:23.48 | 08:29.06 | 1.00 | Fountains. Basketball shots and bridges all follow parabolas.
+cannon.right_1 | 08:29.23 | 08:33.82 | 1.00 | Bullseye! The ball took off and landed right on the roots.
+cannon.right_2 | 08:33.90 | 08:38.67 | 1.00 | Perfect launch. The roots tell you where the flight begins and ends.
+cannon.coach | 08:38.83 | 08:45.02 | 1.00 | Solve! Place the launch pad and the basket where the ball starts and lands, then fire.
+cannon.wrong | 08:45.15 | 08:48.31 | 1.00 | That's not where the ball started and landed.
+cannon.divide | 08:48.54 | 08:52.95 | 1.00 | First, divide the whole equation by the leading coefficient.
+cannon.explain | 08:53.14 | 09:03.47 | 1.00 | Split the middle term, find two numbers with that product and sum and you get the roots The discriminant is positive, so there are two real roots
+stairs.title | 09:10.26 | 09:12.14 | 1.00 | AP Staircase
+stairs.big | 09:12.35 | 09:14.91 | 1.00 | Same jump, every step
+stairs.real | 09:15.07 | 09:26.72 | 0.93 | You save Rs. 50 in week 1, then Rs. 10 more each week In week 20, you save 50 plus 19 times 10, which is 240 rupees
+stairs.right_1 | 09:26.90 | 09:32.38 | 1.00 | Right, same jump each time, so the pattern does the work
+stairs.right_2 | 09:32.53 | 09:36.57 | 1.00 | Correct, you counted the jumps and the starting height properly
+stairs.coach_sum | 09:36.76 | 09:39.69 | 1.00 | Find the total height of all the steps
+stairs.coach_nth | 09:39.88 | 09:43.92 | 1.00 | How tall will that far away step be?
+stairs.n_jumps | 09:44.03 | 09:52.26 | 0.96 | You counted N jumps, but step 1 is already there So there are only n-1 jumps
+stairs.forgot_a | 09:52.44 | 09:54.49 | 0.98 | You forgot the starting height
+stairs.one_short | 09:54.49 | 09:59.21 | 0.88 | One jump shot It's n-1 jumps
+stairs.no_half | 09:59.40 | 10:05.18 | 0.97 | You forgot to half The sum is n over 2 times the bracket
+stairs.need_2a | 10:05.39 | 10:11.02 | 1.00 | Inside the bracket it's 2a Which is first plus last not just a
+stairs.only_last | 10:11.14 | 10:16.53 | 1.00 | That's only the last step Not the total of all the steps
+stairs.explain_nth | 10:16.67 | 10:21.18 | 1.00 | The nth term is a plus n minus 1 times d
+stairs.explain_sum | 10:21.31 | 10:32.02 | 1.00 | The sum is n over 2 times first plus last Gauss's trick, pair up the steps so each pair adds up to the same total
+stairs.explain_odd | 10:32.19 | 10:34.54 | 1.00 | And then add the middle step
+treasure.title | 10:40.36 | 10:41.69 | 1.00 | Treasure map
+treasure.big | 10:41.87 | 10:46.88 | 1.00 | Every place has an address made of X and Y
+treasure.real | 10:46.99 | 10:54.71 | 1.00 | GPS apps use coordinates to work out the distance between you and every shop around you
+treasure.right_1 | 10:54.85 | 10:58.87 | 1.00 | Treasure found Your coordinates were spot on
+treasure.right_2 | 10:58.99 | 11:03.41 | 0.99 | Exactly right You use the formula step by step
+treasure.coach_dig | 11:03.62 | 11:08.08 | 1.00 | Dig where the treasure is buried Click a grid point
+treasure.coach_ratio | 11:08.19 | 11:12.42 | 1.00 | Ratio clue Split the path in the right ratio
+treasure.coach_dist | 11:12.61 | 11:16.45 | 1.00 | How far is the walk as the crow flies?
+treasure.coach_last | 11:16.60 | 11:19.87 | 1.00 | Final treasure Read the clue carefully
+treasure.grid_walk | 11:20.02 | 11:26.99 | 1.00 | That is the walk along the gridlines The straight path is shorter It's the hypotenuse
+treasure.no_root | 11:27.14 | 11:29.51 | 1.00 | You forgot the square root at the end
+treasure.add_squares | 11:29.64 | 11:32.45 | 1.00 | Pythagoras adds the squares
+treasure.square_first | 11:32.58 | 11:36.20 | 1.00 | Square each difference first Then add
+treasure.dist_explain | 11:36.35 | 11:41.44 | 1.00 | The distance is the square root of the x difference squared plus the y difference squared.
+treasure.dug_wrong | 11:41.55 | 11:44.81 | 1.00 | That's not where the treasure was buried.
+treasure.swapped | 11:44.92 | 11:50.53 | 1.00 | You swapped m and n. m goes with the far point b.
+treasure.mid_explain | 11:50.68 | 11:53.87 | 1.00 | The midpoint is the average of the coordinates.
+treasure.sec_explain | 11:54.03 | 12:07.29 | 1.00 | Section formula, x equals m times x2 plus n times x1 all over m plus n. And y works the same way. The treasure is M over M plus N of the way from A to B
+shadow.title | 12:13.79 | 12:15.46 | 1.00 | Shadow Detective
+shadow.big | 12:15.55 | 12:18.17 | 1.00 | Same shape, different size
+shadow.real | 12:18.35 | 12:26.00 | 1.00 | Thales measured the height of an Egyptian pyramid Using just a stick and shadows
+shadow.right_1 | 12:26.19 | 12:31.65 | 1.00 | Case solved The two triangles are similar So the ratios match
+shadow.right_2 | 12:31.84 | 12:37.37 | 1.00 | Correct, you matched height with height and shadow with shadow
+shadow.coach_tower | 12:37.55 | 12:42.33 | 1.00 | Use the stick's shadow to measure the tower No climbing allowed
+shadow.coach_bpt | 12:42.52 | 12:47.70 | 1.00 | The red line is parallel to the base Use Thales theorem
+shadow.flipped | 12:47.79 | 12:53.01 | 1.00 | The ratio is flipped Match height to shadow on both sides
+shadow.added | 12:53.15 | 12:58.48 | 1.00 | Similar triangles scale by multiplying not by adding the difference
+shadow.same_45 | 12:58.67 | 13:04.49 | 1.00 | height equals shadow only when the Sun is at 45 degrees
+shadow.tower_explain | 13:04.66 | 13:12.90 | 1.00 | same Sun angle means similar triangles tower over its shadow equals stick over its shadow
+shadow.bpt_flipped | 13:13.07 | 13:26.01 | 1.00 | the ratio is upside down a D over DB equals a e over EC so EC equals a e times DB Divided by AD
+shadow.bpt_added | 13:26.20 | 13:31.67 | 0.99 | The sides are proportional so multiply Do not just shift them by adding
+shadow.bpt_equal | 13:31.79 | 13:40.73 | 1.00 | EC equals DB Only if AD equals AE Use the ratio
+shadow.bpt_no_divide | 13:40.90 | 13:46.37 | 1.00 | You multiplied AE by DB But forgot to divide by AD
+shadow.bpt_check | 13:46.52 | 13:53.16 | 1.00 | Check with the ratio AD over DB must equal AE over EC
+shadow.bpt_explain | 13:53.31 | 14:05.35 | 1.00 | By the Basic Proportionality Theorem, AD over DB equals AE over EC. So EC equals AE times DB divided by AD.
+trig.title | 14:12.29 | 14:13.95 | 1.00 | Trig Telescope.
+trig.big | 14:14.11 | 14:18.49 | 1.00 | Angles plus one distance give you any height.
+trig.real | 14:18.68 | 14:24.99 | 1.00 | Pilots, surveyors and engineers measure the heights of mountains and buildings this way.
+trig.right_1 | 14:25.16 | 14:30.73 | 1.00 | Right on target. Tan connects the height with the distance.
+trig.right_2 | 14:30.92 | 14:35.10 | 1.00 | Correct. The distance times tan theta gives the height.
+trig.coach | 14:35.31 | 14:39.28 | 1.00 | Drag the slider to aim the telescope at the top of the tower.
+trig.locked | 14:39.46 | 14:43.83 | 1.00 | Locked on. Now, how tall is the tower?
+trig.used_sin | 14:43.95 | 14:52.34 | 0.99 | sine uses the hypotenuse which we do not know we know the adjacent side so use tan
+trig.divided | 14:52.43 | 14:57.89 | 1.00 | you divided the height equals the distance times tan theta
+trig.used_cos | 14:58.03 | 15:05.80 | 1.00 | cos theta is adjacent over hypotenuse it links the distance to the line of sight not to the height
+trig.explain | 15:05.95 | 15:17.49 | 1.00 | the opposite side is the height and the adjacent side is the distance. So tan theta is height over distance. And the height equals the distance times tan theta.
+sector.title | 15:23.39 | 15:25.44 | 1.00 | Slice the pie.
+sector.big | 15:25.56 | 15:28.53 | 1.00 | A slice is a fraction of the whole circle.
+sector.real | 15:28.67 | 15:34.51 | 1.00 | The area a clock's minute hand sweeps in 15 minutes is a 90 degree sector.
+sector.right_1 | 15:34.69 | 15:39.25 | 1.00 | Perfect cut The slice is just the right fraction of the circle
+sector.right_2 | 15:39.39 | 15:43.83 | 1.00 | Correct The angle over 360 times the whole area
+sector.coach | 15:43.95 | 15:49.56 | 1.00 | Drag the red handle to cut the right angle Then work out the area
+sector.cut_ok | 15:49.72 | 15:57.57 | 1.00 | Perfect slice Now, what is its area? Use pi equals 22 over 7
+sector.cut_wrong | 15:57.71 | 16:08.13 | 1.00 | That slice is not the angle you need A right angle, 90 degrees, is a quarter turn And 180 degrees is a straight line
+sector.arc | 16:08.26 | 16:14.67 | 1.00 | That's the arc length formula 2 pi r Area uses pi r squared
+sector.used_180 | 16:14.84 | 16:20.26 | 1.00 | A full circle is 360 degrees Not 180
+sector.whole | 16:20.43 | 16:25.08 | 0.99 | That's the whole pi You need only a fraction of it
+sector.explain | 16:25.22 | 16:31.76 | 1.00 | The area is Theta over 360 times Pi R squared
+pour.title | 16:37.87 | 16:39.35 | 0.90 | The poor lab
+pour.big | 16:39.55 | 16:42.77 | 1.00 | Shapes share secret ratios
+pour.real | 16:42.91 | 16:49.82 | 1.00 | An ice cream cone holds only one third of a cup With the same top and the same height
+pour.right_1 | 16:50.03 | 16:54.14 | 0.97 | Great prediction The poor proves your guess
+pour.right_2 | 16:54.29 | 16:58.73 | 1.00 | Correct, you know the secret ratio between these shapes
+pour.coach | 16:58.93 | 17:03.59 | 0.98 | Predict first, then watch the pore to test your guess
+pour.cone_2 | 17:03.71 | 17:12.52 | 1.00 | Looks like half, right? But the cone narrows to a point, so it holds much less
+pour.cone_4 | 17:12.67 | 17:20.28 | 0.97 | Close, but it's exactly 3 The volume of a cone is 1 third by R squared H
+pour.cone_half | 17:20.43 | 17:25.92 | 1.00 | The cone holds less than half It's exactly one-third.
+pour.cone_explain | 17:26.03 | 17:35.34 | 1.00 | A cylinder holds pi r squared h and a cone holds one-third of that. So three cones fill one cylinder.
+pour.sphere_half | 17:35.47 | 17:38.44 | 1.00 | A sphere is chunkier than you think.
+pour.sphere_3q | 17:38.61 | 17:45.34 | 1.00 | A bit too much. Divide four-thirds pi r cubed by two pi r cubed.
+pour.sphere_third | 17:45.46 | 17:49.22 | 1.00 | That's the cone's ratio, not the spheres.
+pour.sphere_explain | 17:49.41 | 18:00.04 | 0.99 | A sphere is 4 thirds pi r cubed And the cylinder is 2 pi r cubed The ratio is 2 thirds Archimedes' favorite result
+pour.hemi_half | 18:00.19 | 18:07.21 | 1.00 | The hemisphere is 2 thirds pi r cubed And the cylinder is pi r cubed
+pour.hemi_third | 18:07.39 | 18:11.60 | 1.00 | That's the cone ratio A hemisphere bulges out more
+pour.hemi_1 | 18:11.71 | 18:15.84 | 1.00 | The hemisphere misses the corners of the cylinder
+pour.hemi_explain | 18:15.95 | 18:25.69 | 1.00 | The hemisphere is two-thirds pi r cubed. And the cylinder is pi r cubed. So the fraction is two-thirds.
+pour.calc_cyl | 18:25.88 | 18:29.70 | 1.00 | That's the cylinder. A cone is one-third of it.
+pour.calc_square | 18:29.88 | 18:32.98 | 1.00 | The radius must be squared first.
+pour.calc_both | 18:33.15 | 18:38.18 | 1.00 | Use pi r squared h. Then take one-third.
+pour.calc_explain | 18:38.28 | 18:44.78 | 1.00 | The volume is one-third times 22 over 7 times r squared times h.
+seesaw.title | 18:51.07 | 18:52.71 | 1.00 | Mean Seesaw
+seesaw.big | 18:52.83 | 18:55.93 | 1.00 | The mean is the balance point
+seesaw.real | 18:56.11 | 19:01.08 | 1.00 | A batter's average is the total runs divided by the number of innings
+seesaw.right_1 | 19:01.22 | 19:06.14 | 1.00 | Balanced That spot is exactly the mean
+seesaw.right_2 | 19:06.28 | 19:11.19 | 1.00 | Correct Both sides push equally at the mean
+seesaw.coach | 19:11.31 | 19:17.68 | 1.00 | Drag the yellow pivot until the seesaw balances That spot is the mean
+seesaw.push_right | 19:17.80 | 19:27.85 | 1.00 | Not balanced yet The right side pushes harder So slide the pivot to the right Or add up all the values and divide by how many there are
+seesaw.push_left | 19:27.95 | 19:38.41 | 1.00 | Not balanced yet The left side pushes harder So slide the pivot to the left Or add up all the values and divide by how many there are
+prob.title | 19:45.01 | 19:46.61 | 1.00 | probability lab
+prob.big | 19:46.75 | 19:52.17 | 0.99 | chance equals favorable outcomes divided by total outcomes
+prob.real | 19:52.35 | 19:59.41 | 0.92 | a 70 chance of rain means the probability of rain is 0.7 so take an umbrella
+prob.right_1 | 19:59.56 | 20:03.47 | 0.99 | correct favorable outcomes over total outcomes
+prob.right_2 | 20:03.63 | 20:06.99 | 1.00 | well done you counted the outcomes carefully
+prob.coach | 20:07.17 | 20:11.70 | 0.98 | predict the probability. Then we will run the experiment hundreds of times.
+prob.spin_others | 20:11.70 | 20:16.80 | 1.00 | The bottom is the total number of sectors, not the other sectors.
+prob.spin_not | 20:16.98 | 20:20.73 | 0.99 | That's the probability of not getting that color.
+prob.spin_quarter | 20:20.91 | 20:28.02 | 0.98 | There are four colors but they do not have the same number of sectors so they are not equally likely.
+prob.bag_blue | 20:28.19 | 20:33.93 | 1.00 | That's the probability of blue. Not blue is one minus the probability of blue.
+prob.bag_total | 20:34.03 | 20:37.04 | 1.00 | Divide by the total number of marbles.
+prob.bag_colours | 20:37.23 | 20:42.49 | 0.97 | Colors are not equally likely here. Count the marbles, not the colors.
+prob.bag_recount | 20:42.69 | 20:46.09 | 1.00 | Count the green marbles again carefully.
+prob.dice_sums | 20:46.27 | 20:55.05 | 0.99 | There are 11 possible sums, from 2 to 12, but they are not equally likely. Count the 36 ordered pairs.
+prob.dice_12 | 20:55.24 | 21:02.08 | 0.96 | Two dyes give 6 times 6, which is 36 outcomes, not 12.
+prob.dice_order | 21:02.19 | 21:09.45 | 1.00 | Order matters. 2 then 5 and 5 then 2 are different outcomes. Count both.
+prob.dice_explain | 21:09.62 | 21:17.55 | 1.00 | There are 36 equally likely pairs. Count the pairs that add up to the sum and divide by 36.
+prob.explain | 21:17.71 | 21:23.63 | 0.99 | Favorable divided by total. Compare it with your experiment of 400 trials.
+ratios.title | 21:30.27 | 21:31.83 | 1.00 | Ratio Lab.
+ratios.big | 21:31.94 | 21:35.72 | 1.00 | Every right triangle hides three ratios
+ratios.real | 21:35.89 | 21:42.94 | 1.00 | Ramps, roof slopes and staircases are all designed using tan theta
+ratios.right_1 | 21:43.09 | 21:47.89 | 0.98 | Correct, you matched the right sites to the right ratio
+ratios.right_2 | 21:48.03 | 21:52.58 | 0.98 | Exactly, name the sites first and the ratio follows
+ratios.coach_sides | 21:52.76 | 21:58.71 | 0.98 | First, name the sites Tap them in the order I ask Then find the ratio
+ratios.coach_exact | 21:58.83 | 22:03.91 | 1.00 | Use the special triangle to read off the exact value
+ratios.coach_identity | 22:04.10 | 22:10.55 | 0.99 | Use the identity Sin squared theta plus cos squared theta equals 1
+ratios.tap_hyp | 22:10.75 | 22:12.69 | 1.00 | Tap the hypotenuse
+ratios.tap_opp | 22:12.83 | 22:15.08 | 1.00 | Tap the side opposite to theta
+ratios.tap_adj | 22:15.23 | 22:17.44 | 1.00 | Tap the side adjacent to theta
+ratios.named_sin | 22:17.63 | 22:25.43 | 0.99 | Sides named Now sin theta is opposite over hypotenuse Which value is it?
+ratios.named_cos | 22:25.63 | 22:33.27 | 1.00 | Sides named Now, cos theta is adjacent over hypotenuse. Which value is it?
+ratios.named_tan | 22:33.39 | 22:40.54 | 1.00 | Sides named. Now, tan theta is opposite over adjacent. Which value is it?
+ratios.fix_hyp | 22:40.67 | 22:45.25 | 1.00 | The hypotenuse faces the right angle and it is the longest side.
+ratios.fix_opp | 22:45.39 | 22:50.82 | 0.99 | The opposite side sits across from theta. It does not touch theta.
+ratios.fix_adj | 22:50.98 | 22:55.80 | 1.00 | The adjacent side touches theta, but it is not the hypotenuse.
+ratios.thats_sin | 22:55.95 | 23:00.10 | 0.99 | That's sin theta, which is opposite over hypotenuse
+ratios.thats_cos | 23:00.10 | 23:04.92 | 1.00 | That's cos theta, which is adjacent over hypotenuse
+ratios.thats_tan | 23:05.07 | 23:09.27 | 1.00 | That's tan theta, which is opposite over adjacent
+ratios.flip_sin | 23:09.39 | 23:15.42 | 0.99 | That's the flip cosec theta, sin theta is opposite over hypotenuse
+ratios.flip_cos | 23:15.55 | 23:22.12 | 1.00 | That's the flip sec theta, cos theta is adjacent over hypotenuse
+ratios.flip_tan | 23:22.35 | 23:27.71 | 1.00 | That's the flip cot theta Tan theta is opposite over adjacent
+ratios.explain_sin | 23:27.87 | 23:33.78 | 0.99 | Sin theta is opposite over hypotenuse Put in the side lengths to get the value
+ratios.explain_cos | 23:33.96 | 23:40.22 | 1.00 | Cos theta is adjacent over hypotenuse Put in the side lengths to get the value
+ratios.explain_tan | 23:40.39 | 23:46.30 | 1.00 | Tan theta is opposite over adjacent Put in the side lengths to get the value
+ratios.is_sin30 | 23:46.43 | 23:52.05 | 0.99 | That value, one half, is sin 30 degrees Not the one asked
+ratios.is_sin45 | 23:52.18 | 23:58.81 | 1.00 | That value 1 over root 2 is sine 45 degrees, not the one asked.
+ratios.is_sin60 | 23:59.00 | 24:06.45 | 1.00 | That value root 3 over 2 is sine 60 degrees, not the one asked.
+ratios.is_tan30 | 24:06.58 | 24:12.93 | 1.00 | That value 1 over root 3 is tan 30 degrees, not the one asked.
+ratios.is_tan45 | 24:13.15 | 24:18.90 | 1.00 | That value 1 is tan 45 degrees, not the one asked.
+ratios.is_tan60 | 24:19.07 | 24:25.54 | 1.00 | That value, root 3, is tan 60 degrees, not the one asked.
+ratios.sin30 | 24:25.71 | 24:32.36 | 0.99 | In the 1, root 3, 2 triangle, sin 30 degrees, is one half.
+ratios.sin45 | 24:32.51 | 24:39.36 | 0.99 | In the 1, 1 root 2 triangle, sin 45 degrees, is 1 over root 2.
+ratios.sin60 | 24:39.56 | 24:46.50 | 0.99 | In the 1, root 3, 2 triangle, sin 60 degrees, is root 3 over 2.
+ratios.cos30 | 24:46.68 | 24:54.07 | 1.00 | In the 1, root 3, 2 triangle, cos 30 degrees is root 3 over 2.
+ratios.cos45 | 24:54.19 | 25:01.52 | 1.00 | In the 1, 1, root 2 triangle, cos 45 degrees is 1 over root 2.
+ratios.cos60 | 25:01.71 | 25:08.43 | 1.00 | In the 1, root 3, 2 triangle, cos 60 degrees is 1 half.
+ratios.tan30 | 25:08.59 | 25:16.02 | 1.00 | In the 1, root 3, 2 triangle, tan 30 degrees is 1 over root 3.
+ratios.tan45 | 25:16.27 | 25:22.70 | 1.00 | In the 1, 1 root 2 triangle, tan 45 degrees is 1.
+ratios.tan60 | 25:22.83 | 25:28.95 | 1.00 | In the 1, root 3, 2 triangle, tan 60 degrees is root 3.
+ratios.id_not_minus | 25:29.08 | 25:35.34 | 1.00 | Cos theta is not 1 minus sine theta. It's the squares that add up to 1.
+ratios.id_cosec | 25:35.49 | 25:40.95 | 1.00 | That's cosec theta, which is 1 over sine theta.
+ratios.id_explain | 25:41.10 | 25:51.19 | 1.00 | Cos squared theta equals 1 minus sine squared theta. Take the square root to get cos theta and check with Pythagoras.
+tangent.title | 25:57.95 | 25:59.36 | 1.00 | Tangent touch.
+tangent.big | 25:59.40 | 26:03.63 | 1.00 | A tangent touches a circle at exactly one point.
+tangent.real | 26:03.78 | 26:10.50 | 1.00 | A wheel touches the road at just one point. The road is a tangent to the wheel.
+tangent.right_1 | 26:10.69 | 26:16.11 | 1.00 | Correct, the radius meets the tangent at 90 degrees
+tangent.right_2 | 26:16.26 | 26:21.56 | 1.00 | Well done, you used the right angle at the point of contact
+tangent.coach_ruler | 26:21.72 | 26:27.76 | 1.00 | Turn the ruler with the slider until it touches the circle at exactly one point
+tangent.coach_corners | 26:27.95 | 26:33.30 | 1.00 | Tap the two corners where the radius meets a tangent Those are 90 degrees
+tangent.both_90 | 26:33.47 | 26:43.90 | 1.00 | Both are 90 degrees Now, the angles of quadrilateral OAPB add up to 360 degrees.
+tangent.found | 26:44.13 | 26:50.95 | 1.00 | Tangent found. See the 90 degree angle at T. Now, how long is PT?
+tangent.not_90 | 26:51.15 | 27:00.08 | 0.99 | That angle is not 90 degrees. The radius meets the tangent at the points of contact A and B.
+tangent.same_angle | 27:00.26 | 27:09.42 | 1.00 | Angle AOB is not equal to angle APB. Use the angle sum of the quadrilateral OAPB.
+tangent.half_angle | 27:09.55 | 27:16.85 | 1.00 | That's only angle AOP, which is half of angle AOB.
+tangent.forgot_90s | 27:17.08 | 27:21.75 | 1.00 | You forgot to subtract the two right angles at A and B.
+tangent.angle_explain | 27:21.96 | 27:38.48 | 1.00 | OA is perpendicular to PA and OB is perpendicular to PB. So angle AOB is 360 degrees, minus 90, minus 90, minus angle APB. Also PA equals PB.
+tangent.not_minus | 27:38.68 | 27:50.19 | 0.99 | PT is not OP minus R, because O, T and P are not on one straight line. Use Pythagoras in the right triangle, O, T, P.
+tangent.op_hyp | 27:50.35 | 27:57.65 | 1.00 | OP is the hypotenuse. So subtract. PT squared equals OP squared minus OT squared.
+tangent.too_long | 27:57.79 | 28:03.33 | 1.00 | Too long. PT must be shorter than OP, the hypotenuse.
+tangent.len_explain | 28:03.55 | 28:14.56 | 1.00 | OT is perpendicular to PT, so triangle OTP is right angled at T. PT squared equals OP squared minus OT squared.

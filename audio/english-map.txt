@@ -1,0 +1,312 @@
+# General
+voice_on | Voice explanations are on. I will explain every mistake.
+good_1 | Brilliant!
+good_2 | Nailed it!
+good_3 | Great thinking!
+good_4 | Spot on!
+good_5 | Excellent!
+good_6 | Super! You're on fire!
+good_7 | Wonderful! That's exactly right.
+good_8 | Fantastic work! Keep it coming.
+why | Let's see why.
+why_2 | Not quite. Let's look at it together.
+why_3 | Almost there. Here's what happened.
+why_4 | Good try! Let's find the slip.
+why_5 | Hmm, that's not it. Let me show you.
+next_1 | Now you know the trick. Let's try the next one.
+next_2 | Remember this, and the next round will be easy.
+next_3 | Mistakes help us learn. You've got this!
+result_0 | Keep going. Every expert was once a beginner.
+result_1 | Good start!
+result_2 | Great run!
+result_3 | Perfect trail! Amazing work!
+score_0 | You scored zero out of fifty.
+score_5 | You scored five out of fifty.
+score_10 | You scored ten out of fifty.
+score_15 | You scored fifteen out of fifty.
+score_20 | You scored twenty out of fifty.
+score_25 | You scored twenty-five out of fifty.
+score_30 | You scored thirty out of fifty.
+score_35 | You scored thirty-five out of fifty.
+score_40 | You scored forty out of fifty.
+score_45 | You scored forty-five out of fifty.
+score_50 | You scored fifty out of fifty.
+# Integer Frog
+frog.title | Integer Frog.
+frog.big | Adding means hopping.
+frog.real | The temperature is minus four degrees, and it rises by six. Hop six to the right, and you reach two degrees.
+frog.right_1 | Right! You followed every hop on the number line.
+frog.right_2 | Exactly. Plus moves right, minus moves left, and you kept track perfectly.
+frog.coach_0 | Click the lily pad where the frog will land!
+frog.coach_1 | Think: which direction, and how many hops?
+frog.coach_2 | Careful with the double minus.
+frog.coach_3 | You're getting the hang of it!
+frog.coach_4 | Last pond. Make it count!
+frog.wrong | That's not where the frog landed. Let's follow the hops.
+frog.add_pos | Start at the first number. Adding a positive number means hopping to the right.
+frog.add_neg | Start at the first number. Adding a negative number means hopping to the left.
+frog.sub_pos | Start at the first number. Subtracting a positive number means hopping to the left.
+frog.sub_neg | Subtracting a negative number flips the direction, so the frog hops to the right.
+frog.tip | Tip: you added instead of subtracting. A minus sign means hop the opposite way.
+# Pizza Fractions
+pizza.title | Pizza Fractions.
+pizza.big | Same pizza, different cuts.
+pizza.real | Eating two of eight slices is the same as eating one quarter of the pizza.
+pizza.right_1 | Yes! Same amount of pizza, just cut into a different number of slices.
+pizza.right_2 | Perfect. Top over bottom, simplified all the way.
+pizza.coach_serve | Tap slices to add toppings. Then serve!
+pizza.coach_pick | Which fraction is this pizza, in its simplest form?
+pizza.serve_wrong | The fraction you topped is not the one that was ordered.
+pizza.serve_explain | Each big part was cut into smaller slices. Multiply the top and the bottom by the same number, and you get an equal fraction.
+pizza.serve_slip | Common slip: you shaded the top number as slices, but these slices are smaller than the big parts.
+pizza.not_simple | Your fraction is correct, but not simplified. Divide the top and the bottom by their H.C.F.
+pizza.plain | That's the plain part, not the topped part.
+pizza.leftover | The bottom must be the total number of slices, not the leftover slices.
+pizza.recount | Count again carefully. How many slices are topped?
+pizza.pick_explain | Topped slices over total slices gives the fraction. Then divide both by their H.C.F. to simplify it.
+# Balance the Scale
+balance.title | Balance the Scale.
+balance.big | An equation is a balanced scale.
+balance.real | Three equal packets plus two kilograms weigh eleven kilograms. Remove two kilograms from each side, so three packets weigh nine kilograms, and one packet weighs three kilograms.
+balance.right_1 | Balanced! You did the same thing to both sides.
+balance.right_2 | Well done. Keeping both sides equal is the whole secret of solving equations.
+balance.coach | Get one bag alone on the left. Make the same move on both sides!
+balance.tipped | The scale tipped! Changing only one side breaks the equals sign. Whatever you do to one side, do to the other.
+# Factor Tree Forest
+factor.title | Factor Tree Forest.
+factor.big | Every number has a prime D.N.A.
+factor.real | Online security relies on how hard it is to split huge numbers into primes!
+factor.right_1 | Great split! Keep going until every branch ends in a prime.
+factor.right_2 | Correct. That prime divides the number with nothing left over.
+factor.coach | Pick a prime axe that divides the glowing number.
+factor.no_divide | That prime doesn't divide this number.
+factor.tip_2 | The number is even, so two works.
+factor.tip_3 | Its digits add up to a multiple of three, so three works.
+factor.tip_5 | It ends in zero or five, so five works.
+factor.tip_big | Try seven, eleven or thirteen.
+# Zero Hunter
+zeros.title | Zero Hunter.
+zeros.big | Zeros are where the graph touches the x axis.
+zeros.real | A ball's height is a quadratic in time. Its zeros tell you when it leaves the ground and when it lands.
+zeros.right_1 | Yes! The curve crosses the x axis exactly there.
+zeros.right_2 | Spot on. Those are the two zeros of the quadratic.
+zeros.coach | The graph is hidden! Click the two spots on the x axis where it will cross.
+zeros.wrong | Those aren't the points where the curve crosses the x axis.
+zeros.explain | Find two numbers that multiply to the constant term and add up to the middle coefficient, then factorise. Check: the sum of the zeros is minus b over a, and the product is c over a.
+# Where Lines Meet
+lines.title | Where Lines Meet.
+lines.big | Two equations make two lines.
+lines.real | Two adult tickets and one child ticket cost two hundred and fifty rupees. One adult and two child tickets cost two hundred rupees. The crossing point gives both prices.
+lines.right_1 | Correct! That point sits on both lines at once.
+lines.right_2 | Well spotted. Both equations agree at that point.
+lines.coach_0 | Solve, then click the grid point where both lines cross.
+lines.coach_1 | Hmm, could these lines even meet? Check the ratios!
+lines.wrong_parallel | These lines are parallel. They never cross, so there is no solution.
+lines.wrong_none | These lines do cross.
+lines.wrong_point | That point isn't on both lines.
+lines.explain_parallel | The x and y coefficients are in the same ratio, but the constants are not. Same slope, different position, so the lines are parallel, and there is no solution.
+lines.explain_cross | Here is where the lines cross. Check the point in both equations. Tip: for elimination, match one coefficient, then subtract the equations.
+# Parabola Cannon
+cannon.title | Parabola Cannon.
+cannon.big | The roots are where the flight starts and where it lands.
+cannon.real | Fountains, basketball shots and bridges all follow parabolas.
+cannon.right_1 | Bullseye! The ball took off and landed right on the roots.
+cannon.right_2 | Perfect launch. The roots tell you where the flight begins and ends.
+cannon.coach | Solve. Place the launch pad and the basket where the ball starts and lands, then fire!
+cannon.wrong | That's not where the ball started and landed.
+cannon.divide | First, divide the whole equation by the leading coefficient.
+cannon.explain | Split the middle term: find two numbers with that product and sum, and you get the roots. The discriminant is positive, so there are two real roots.
+# AP Staircase
+stairs.title | A.P. Staircase.
+stairs.big | Same jump, every step.
+stairs.real | You save fifty rupees in week one, then ten rupees more each week. In week twenty, you save fifty plus nineteen times ten, which is two hundred and forty rupees.
+stairs.right_1 | Right! Same jump each time, so the pattern does the work.
+stairs.right_2 | Correct. You counted the jumps and the starting height properly.
+stairs.coach_sum | Find the total height of all the steps.
+stairs.coach_nth | How tall will that far-away step be?
+stairs.n_jumps | You counted n jumps. But step one is already there, so there are only n minus one jumps.
+stairs.forgot_a | You forgot the starting height, a.
+stairs.one_short | One jump short. It's n minus one jumps.
+stairs.no_half | You forgot to halve. The sum is n over two, times the bracket.
+stairs.need_2a | Inside the bracket it's two a, which is first plus last, not just a.
+stairs.only_last | That's only the last step, not the total of all the steps.
+stairs.explain_nth | The nth term is a, plus n minus one times d.
+stairs.explain_sum | The sum is n over two, times first plus last. Gauss's trick: pair up the steps, so each pair adds up to the same total.
+stairs.explain_odd | And then add the middle step.
+# Treasure Map
+treasure.title | Treasure Map.
+treasure.big | Every place has an address, made of x and y.
+treasure.real | G.P.S. apps use coordinates to work out the distance between you and every shop around you.
+treasure.right_1 | Treasure found! Your coordinates were spot on.
+treasure.right_2 | Exactly right. You used the formula step by step.
+treasure.coach_dig | Dig where the treasure is buried. Click a grid point!
+treasure.coach_ratio | Ratio clue! Split the path in the right ratio.
+treasure.coach_dist | How far is the walk, as the crow flies?
+treasure.coach_last | Final treasure. Read the clue carefully!
+treasure.grid_walk | That is the walk along the grid lines. The straight path is shorter: it's the hypotenuse!
+treasure.no_root | You forgot the square root at the end.
+treasure.add_squares | Pythagoras adds the squares.
+treasure.square_first | Square each difference first, then add.
+treasure.dist_explain | The distance is the square root of the x difference squared, plus the y difference squared.
+treasure.dug_wrong | That's not where the treasure was buried.
+treasure.swapped | You swapped m and n. m goes with the far point, B.
+treasure.mid_explain | The midpoint is the average of the coordinates.
+treasure.sec_explain | Section formula: x equals m times x two, plus n times x one, all over m plus n, and y works the same way. The treasure is m over m plus n of the way from A to B.
+# Shadow Detective
+shadow.title | Shadow Detective.
+shadow.big | Same shape, different size.
+shadow.real | Thales measured the height of an Egyptian pyramid using just a stick and shadows!
+shadow.right_1 | Case solved! The two triangles are similar, so the ratios match.
+shadow.right_2 | Correct. You matched height with height, and shadow with shadow.
+shadow.coach_tower | Use the stick's shadow to measure the tower. No climbing allowed!
+shadow.coach_bpt | The red line is parallel to the base. Use Thales' theorem!
+shadow.flipped | The ratio is flipped. Match height to shadow on both sides.
+shadow.added | Similar triangles scale by multiplying, not by adding the difference.
+shadow.same_45 | Height equals shadow only when the sun is at forty-five degrees.
+shadow.tower_explain | Same sun angle means similar triangles. Tower over its shadow equals stick over its shadow.
+shadow.bpt_flipped | The ratio is upside down. A D over D B equals A E over E C, so E C equals A E times D B, divided by A D.
+shadow.bpt_added | The sides are proportional, so multiply. Don't just shift them by adding.
+shadow.bpt_equal | E C equals D B only if A D equals A E. Use the ratio!
+shadow.bpt_no_divide | You multiplied A E by D B, but forgot to divide by A D.
+shadow.bpt_check | Check with the ratio: A D over D B must equal A E over E C.
+shadow.bpt_explain | By the basic proportionality theorem, A D over D B equals A E over E C. So E C equals A E times D B, divided by A D.
+# Trig Telescope
+trig.title | Trig Telescope.
+trig.big | Angles plus one distance give you any height.
+trig.real | Pilots, surveyors and engineers measure the heights of mountains and buildings this way.
+trig.right_1 | Right on target! Tan connects the height with the distance.
+trig.right_2 | Correct. The distance times tan theta gives the height.
+trig.coach | Drag the slider to aim the telescope at the top of the tower.
+trig.locked | Locked on! Now, how tall is the tower?
+trig.used_sin | Sine uses the hypotenuse, which we don't know. We know the adjacent side, so use tan.
+trig.divided | You divided. The height equals the distance times tan theta.
+trig.used_cos | Cos theta is adjacent over hypotenuse. It links the distance to the line of sight, not to the height.
+trig.explain | The opposite side is the height, and the adjacent side is the distance. So tan theta is height over distance, and the height equals the distance times tan theta.
+# Slice the Pie
+sector.title | Slice the Pie.
+sector.big | A slice is a fraction of the whole circle.
+sector.real | The area a clock's minute hand sweeps in fifteen minutes is a ninety degree sector.
+sector.right_1 | Perfect cut! The slice is just the right fraction of the circle.
+sector.right_2 | Correct. The angle over three hundred and sixty, times the whole area.
+sector.coach | Drag the red handle to cut the right angle. Then work out the area!
+sector.cut_ok | Perfect slice! Now, what is its area? Use pi equals twenty-two over seven.
+sector.cut_wrong | That slice isn't the angle you need. A right angle, ninety degrees, is a quarter turn, and one hundred and eighty degrees is a straight line.
+sector.arc | That's the arc length formula, two pi r. Area uses pi r squared.
+sector.used_180 | A full circle is three hundred and sixty degrees, not one hundred and eighty.
+sector.whole | That's the whole pie. You need only a fraction of it.
+sector.explain | The area is theta over three hundred and sixty, times pi r squared.
+# The Pour Lab
+pour.title | The Pour Lab.
+pour.big | Shapes share secret ratios.
+pour.real | An ice-cream cone holds only one third of a cup with the same top and the same height.
+pour.right_1 | Great prediction! The pour proves your guess.
+pour.right_2 | Correct. You know the secret ratio between these shapes.
+pour.coach | Predict first, then watch the pour to test your guess!
+pour.cone_2 | Looks like half, right? But the cone narrows to a point, so it holds much less.
+pour.cone_4 | Close, but it's exactly three. The volume of a cone is one third pi r squared h.
+pour.cone_half | The cone holds less than half. It's exactly one third.
+pour.cone_explain | A cylinder holds pi r squared h, and a cone holds one third of that, so three cones fill one cylinder.
+pour.sphere_half | A sphere is chunkier than you think!
+pour.sphere_3q | A bit too much. Divide four thirds pi r cubed by two pi r cubed.
+pour.sphere_third | That's the cone's ratio, not the sphere's.
+pour.sphere_explain | A sphere is four thirds pi r cubed, and the cylinder is two pi r cubed. The ratio is two thirds. Archimedes' favourite result!
+pour.hemi_half | The hemisphere is two thirds pi r cubed, and the cylinder is pi r cubed.
+pour.hemi_third | That's the cone ratio. A hemisphere bulges out more.
+pour.hemi_1 | The hemisphere misses the corners of the cylinder.
+pour.hemi_explain | The hemisphere is two thirds pi r cubed, and the cylinder is pi r cubed, so the fraction is two thirds.
+pour.calc_cyl | That's the cylinder. A cone is one third of it.
+pour.calc_square | The radius must be squared first.
+pour.calc_both | Use pi r squared h, then take one third.
+pour.calc_explain | The volume is one third, times twenty-two over seven, times r squared, times h.
+# Mean Seesaw
+seesaw.title | Mean Seesaw.
+seesaw.big | The mean is the balance point.
+seesaw.real | A batter's average is the total runs divided by the number of innings.
+seesaw.right_1 | Balanced! That spot is exactly the mean.
+seesaw.right_2 | Correct. Both sides push equally at the mean.
+seesaw.coach | Drag the yellow pivot until the seesaw balances. That spot is the mean!
+seesaw.push_right | Not balanced yet. The right side pushes harder, so slide the pivot to the right. Or add up all the values and divide by how many there are!
+seesaw.push_left | Not balanced yet. The left side pushes harder, so slide the pivot to the left. Or add up all the values and divide by how many there are!
+# Probability Lab
+prob.title | Probability Lab.
+prob.big | Chance equals favourable outcomes divided by total outcomes.
+prob.real | A seventy percent chance of rain means the probability of rain is zero point seven, so take an umbrella!
+prob.right_1 | Correct! Favourable outcomes over total outcomes.
+prob.right_2 | Well done. You counted the outcomes carefully.
+prob.coach | Predict the probability. Then we'll run the experiment hundreds of times!
+prob.spin_others | The bottom is the total number of sectors, not the other sectors.
+prob.spin_not | That's the probability of not getting that colour.
+prob.spin_quarter | There are four colours, but they don't have the same number of sectors, so they aren't equally likely.
+prob.bag_blue | That's the probability of blue. Not blue is one minus the probability of blue.
+prob.bag_total | Divide by the total number of marbles.
+prob.bag_colours | Colours aren't equally likely here. Count the marbles, not the colours!
+prob.bag_recount | Count the green marbles again carefully.
+prob.dice_sums | There are eleven possible sums, from two to twelve, but they're not equally likely. Count the thirty-six ordered pairs.
+prob.dice_12 | Two dice give six times six, which is thirty-six outcomes, not twelve.
+prob.dice_order | Order matters. Two then five, and five then two, are different outcomes. Count both!
+prob.dice_explain | There are thirty-six equally likely pairs. Count the pairs that add up to the sum, and divide by thirty-six.
+prob.explain | Favourable divided by total. Compare it with your experiment of four hundred trials.
+# Ratio Lab
+ratios.title | Ratio Lab.
+ratios.big | Every right triangle hides three ratios.
+ratios.real | Ramps, roof slopes and staircases are all designed using tan theta.
+ratios.right_1 | Correct! You matched the right sides to the right ratio.
+ratios.right_2 | Exactly. Name the sides first, and the ratio follows.
+ratios.coach_sides | First, name the sides. Tap them in the order I ask. Then find the ratio!
+ratios.coach_exact | Use the special triangle to read off the exact value.
+ratios.coach_identity | Use the identity: sine squared theta plus cos squared theta equals one.
+ratios.tap_hyp | Tap the hypotenuse.
+ratios.tap_opp | Tap the side opposite to theta.
+ratios.tap_adj | Tap the side adjacent to theta.
+ratios.named_sin | Sides named! Now, sine theta is opposite over hypotenuse. Which value is it?
+ratios.named_cos | Sides named! Now, cos theta is adjacent over hypotenuse. Which value is it?
+ratios.named_tan | Sides named! Now, tan theta is opposite over adjacent. Which value is it?
+ratios.fix_hyp | The hypotenuse faces the right angle, and it is the longest side.
+ratios.fix_opp | The opposite side sits across from theta. It doesn't touch theta.
+ratios.fix_adj | The adjacent side touches theta, but it is not the hypotenuse.
+ratios.thats_sin | That's sine theta, which is opposite over hypotenuse.
+ratios.thats_cos | That's cos theta, which is adjacent over hypotenuse.
+ratios.thats_tan | That's tan theta, which is opposite over adjacent.
+ratios.flip_sin | That's the flip, cosec theta. Sine theta is opposite over hypotenuse.
+ratios.flip_cos | That's the flip, sec theta. Cos theta is adjacent over hypotenuse.
+ratios.flip_tan | That's the flip, cot theta. Tan theta is opposite over adjacent.
+ratios.explain_sin | Sine theta is opposite over hypotenuse. Put in the side lengths to get the value.
+ratios.explain_cos | Cos theta is adjacent over hypotenuse. Put in the side lengths to get the value.
+ratios.explain_tan | Tan theta is opposite over adjacent. Put in the side lengths to get the value.
+ratios.is_sin30 | That value, one half, is sine thirty degrees, not the one asked.
+ratios.is_sin45 | That value, one over root two, is sine forty-five degrees, not the one asked.
+ratios.is_sin60 | That value, root three over two, is sine sixty degrees, not the one asked.
+ratios.is_tan30 | That value, one over root three, is tan thirty degrees, not the one asked.
+ratios.is_tan45 | That value, one, is tan forty-five degrees, not the one asked.
+ratios.is_tan60 | That value, root three, is tan sixty degrees, not the one asked.
+ratios.sin30 | In the one, root three, two triangle, sine thirty degrees is one half.
+ratios.sin45 | In the one, one, root two triangle, sine forty-five degrees is one over root two.
+ratios.sin60 | In the one, root three, two triangle, sine sixty degrees is root three over two.
+ratios.cos30 | In the one, root three, two triangle, cos thirty degrees is root three over two.
+ratios.cos45 | In the one, one, root two triangle, cos forty-five degrees is one over root two.
+ratios.cos60 | In the one, root three, two triangle, cos sixty degrees is one half.
+ratios.tan30 | In the one, root three, two triangle, tan thirty degrees is one over root three.
+ratios.tan45 | In the one, one, root two triangle, tan forty-five degrees is one.
+ratios.tan60 | In the one, root three, two triangle, tan sixty degrees is root three.
+ratios.id_not_minus | Cos theta is not one minus sine theta. It's the squares that add up to one.
+ratios.id_cosec | That's cosec theta, which is one over sine theta.
+ratios.id_explain | Cos squared theta equals one minus sine squared theta. Take the square root to get cos theta, and check with Pythagoras.
+# Tangent Touch
+tangent.title | Tangent Touch.
+tangent.big | A tangent touches a circle at exactly one point.
+tangent.real | A wheel touches the road at just one point. The road is a tangent to the wheel!
+tangent.right_1 | Correct! The radius meets the tangent at ninety degrees.
+tangent.right_2 | Well done. You used the right angle at the point of contact.
+tangent.coach_ruler | Turn the ruler with the slider until it touches the circle at exactly one point.
+tangent.coach_corners | Tap the two corners where the radius meets a tangent. Those are ninety degrees!
+tangent.both_90 | Both are ninety degrees! Now, the angles of quadrilateral O A P B add up to three hundred and sixty degrees.
+tangent.found | Tangent found! See the ninety degree angle at T. Now, how long is P T?
+tangent.not_90 | That angle isn't ninety degrees. The radius meets the tangent at the points of contact, A and B.
+tangent.same_angle | Angle A O B is not equal to angle A P B. Use the angle sum of the quadrilateral O A P B.
+tangent.half_angle | That's only angle A O P, which is half of angle A O B.
+tangent.forgot_90s | You forgot to subtract the two right angles at A and B.
+tangent.angle_explain | O A is perpendicular to P A, and O B is perpendicular to P B. So angle A O B is three hundred and sixty degrees, minus ninety, minus ninety, minus angle A P B. Also, P A equals P B.
+tangent.not_minus | P T isn't O P minus r, because O, T and P are not on one straight line. Use Pythagoras in the right triangle O T P.
+tangent.op_hyp | O P is the hypotenuse, so subtract. P T squared equals O P squared minus O T squared.
+tangent.too_long | Too long! P T must be shorter than O P, the hypotenuse.
+tangent.len_explain | O T is perpendicular to P T, so triangle O T P is right-angled at T. P T squared equals O P squared minus O T squared.
